@@ -1,0 +1,25 @@
+# Safir Labs
+
+> Independent product studio building mobile apps, games, AI tools, and practical software for iOS, Android, and the web.
+
+## Identity
+- **Name:** Safir Labs
+- **Website:** https://safirlabs.com
+- **Contact:** hello@safirlabs.com
+- **Support:** support@safirlabs.com
+- **Privacy Policy:** https://safirlabs.com/privacy.html
+- **Platforms:** Apple App Store (iOS), Google Play (Android), Web
+
+## Focus Areas
+- Mobile utility and productivity applications
+- Original casual and replayable games
+- AI-powered tools and workflows
+
+## Products
+<!-- Add each launched app/game below with a 1-line summary and store links -->
+- Update this section as apps and games are published under Safir Labs.
+
+## Social & Profiles
+- GitHub: https://github.com/safirlabs
+- X: https://x.com/safirlabs
+- Instagram: https://instagram.com/safirlabs

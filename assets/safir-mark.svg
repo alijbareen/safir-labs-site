@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Safir Labs emblem">
+  <title>Safir Labs</title>
+  <!-- Outer faceted sapphire diamond -->
+  <polygon points="64,10 112,50 64,118 16,50" fill="#2563EB"/>
+  <!-- Top-left bright facet -->
+  <polygon points="64,10 42,50 16,50" fill="#38BDF8"/>
+  <!-- Top-center crown facet -->
+  <polygon points="64,10 86,50 42,50" fill="#60A5FA"/>
+  <!-- Top-right deep facet -->
+  <polygon points="64,10 112,50 86,50" fill="#1D4ED8"/>
+  <!-- Lower-left pavilion facet -->
+  <polygon points="16,50 42,50 64,118" fill="#1E40AF"/>
+  <!-- Lower-center pavilion facet -->
+  <polygon points="42,50 86,50 64,118" fill="#2563EB"/>
+  <!-- Lower-right shadow facet -->
+  <polygon points="86,50 112,50 64,118" fill="#172554"/>
+  <!-- Crisp subtle crown highlight -->
+  <polygon points="64,10 42,50 64,44" fill="#BAE6FD" fill-opacity="0.35"/>
+</svg>

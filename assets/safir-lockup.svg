@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" fill="none" role="img" aria-label="Safir Labs logo">
+  <title>Safir Labs</title>
+  <rect width="640" height="160" rx="16" fill="#090C12"/>
+  <!-- Faceted sapphire emblem -->
+  <g transform="translate(54, 16)">
+    <polygon points="64,10 112,50 64,118 16,50" fill="#2563EB"/>
+    <polygon points="64,10 42,50 16,50" fill="#38BDF8"/>
+    <polygon points="64,10 86,50 42,50" fill="#60A5FA"/>
+    <polygon points="64,10 112,50 86,50" fill="#1D4ED8"/>
+    <polygon points="16,50 42,50 64,118" fill="#1E40AF"/>
+    <polygon points="42,50 86,50 64,118" fill="#2563EB"/>
+    <polygon points="86,50 112,50 64,118" fill="#172554"/>
+    <polygon points="64,10 42,50 64,44" fill="#BAE6FD" fill-opacity="0.35"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="196" y="102" font-family="Plus Jakarta Sans, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" letter-spacing="-2">
+    <tspan font-weight="700" fill="#F4F7FB">Safir</tspan>
+    <tspan dx="12" font-weight="400" fill="#38BDF8">Labs</tspan>
+  </text>
+</svg>
