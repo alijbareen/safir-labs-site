@@ -3,32 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Safir Labs — Apps, Games &amp; Everything Next</title>
+    <title>Safir Labs</title>
     <meta
       name="description"
-      content="Safir Labs is an independent product studio building mobile apps, party games, and exam prep tools in Arabic, Hebrew, and English."
+      content="Safir Labs builds mobile apps and games for iOS and Android."
     />
-    <meta name="theme-color" content="#090C12" />
+    <meta name="theme-color" content="#FAF9F7" />
     <link rel="canonical" href="https://safirlabs.com/" />
     <link rel="icon" type="image/svg+xml" href="./assets/safir-mark.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="./styles.css" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Safir Labs — Apps, Games & Everything Next" />
+    <meta property="og:title" content="Safir Labs" />
     <meta
       property="og:description"
-      content="Independent software studio building 22 apps and games in Arabic, Hebrew, and English."
+      content="Mobile apps and games for iOS and Android."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://safirlabs.com/" />
 
-    <!-- Search Engine Entity Schema -->
+    <!-- Schema -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -36,7 +30,6 @@
         "name": "Safir Labs",
         "url": "https://safirlabs.com",
         "logo": "https://safirlabs.com/assets/safir-mark.svg",
-        "description": "Independent product studio building mobile apps, party games, and exam prep tools in Arabic, Hebrew, and English.",
         "email": "hello@safirlabs.com",
         "sameAs": [
           "https://github.com/safirlabs",
@@ -52,305 +45,187 @@
     <header class="site-header">
       <div class="container nav">
         <a class="brand" href="./index.html">
-          <img src="./assets/safir-mark.svg" alt="" width="24" height="24" />
-          <span>Safir <span class="labs">Labs</span></span>
+          <img class="brand-mark" src="./assets/safir-mark.svg" alt="" width="26" height="26" />
+          <span>Safir Labs</span>
         </a>
-        <nav class="nav-links" aria-label="Primary">
-          <a href="#catalog">Catalog</a>
-          <a href="./support.html">Support</a>
-          <a href="./privacy.html">Privacy</a>
-          <a href="https://github.com/safirlabs" rel="noopener noreferrer">GitHub</a>
-        </nav>
+
+        <div class="nav-right">
+          <nav class="social-row" aria-label="Social links">
+            <a class="icon-link" href="https://github.com/safirlabs" aria-label="GitHub" rel="noopener noreferrer">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.55v-2.16c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.16 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.42.36.78 1.06.78 2.14v3.17c0 .31.21.66.8.55A11.5 11.5 0 0 0 12 .5Z"/>
+              </svg>
+            </a>
+            <a class="icon-link" href="https://www.instagram.com/safirlabs/" aria-label="Instagram" rel="noopener noreferrer">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a class="icon-link" href="https://www.tiktok.com/@safirlabs" aria-label="TikTok" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.34 0 .66.06.96.16V9.04a6.33 6.33 0 0 0-.96-.08A6.34 6.34 0 0 0 3.15 15.3 6.34 6.34 0 0 0 9.49 21.6a6.34 6.34 0 0 0 6.34-6.34V8.57a8.26 8.26 0 0 0 4.76 1.5V6.69h-1Z"/>
+              </svg>
+            </a>
+            <a class="icon-link" href="https://www.youtube.com/@SafirLabs" aria-label="YouTube" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.5 6.2a3.01 3.01 0 0 0-2.12-2.13C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.52A3.01 3.01 0 0 0 .5 6.2C0 8.08 0 12 0 12s0 3.92.5 5.8a3.01 3.01 0 0 0 2.12 2.13c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3.01 3.01 0 0 0 2.12-2.13C24 15.92 24 12 24 12s0-3.92-.5-5.8ZM9.6 15.6V8.4l6.25 3.6-6.25 3.6Z"/>
+              </svg>
+            </a>
+            <a class="icon-link" href="https://x.com/safirlabsapp" aria-label="X" rel="noopener noreferrer">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"/>
+              </svg>
+            </a>
+          </nav>
+          <a class="nav-mail" href="mailto:hello@safirlabs.com">hello@safirlabs.com</a>
+        </div>
       </div>
     </header>
 
     <main>
-      <section class="hero">
-        <div class="container hero-grid">
-          <div>
-            <p class="eyebrow">
-              <span lang="ar" dir="rtl">سفير</span> &middot;
-              <span lang="he" dir="rtl">ספיר</span> &middot;
-              Independent Product Studio
-            </p>
-            <h1>Built for Arabic, Hebrew &amp; English.</h1>
-            <p class="hero-copy">
-              Safir Labs ships focused mobile apps, pass-the-phone party games,
-              and exam prep software for iOS and Android—no bloated feeds, no
-              throwaway templates.
-            </p>
-            <div class="hero-actions">
-              <a class="btn btn-primary" href="#catalog">Browse 22 products</a>
-              <a class="text-link" href="mailto:hello@safirlabs.com">hello@safirlabs.com</a>
-            </div>
-          </div>
-
-          <dl class="ledger" aria-label="Studio facts">
-            <div class="ledger-row">
-              <dt>Products</dt>
-              <dd>13 apps &middot; 9 games</dd>
-            </div>
-            <div class="ledger-row">
-              <dt>Live now</dt>
-              <dd>KikoDraw (iOS)</dd>
-            </div>
-            <div class="ledger-row">
-              <dt>Languages</dt>
-              <dd>AR &middot; HE &middot; EN</dd>
-            </div>
-            <div class="ledger-row">
-              <dt>Platforms</dt>
-              <dd>iOS &middot; Android</dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-      <section class="featured" aria-labelledby="featured-title">
-        <div class="container featured-grid">
-          <div>
-            <div class="status-line">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span>Live on App Store</span>
-            </div>
-            <h2 id="featured-title">KikoDraw: Kids Coloring Book</h2>
-            <p>
-              Offline, ad-free coloring and drawing studio built for toddlers
-              (2+) and young kids. Calm scenes, tactile brushes, and parent-gated
-              controls on iPhone and iPad.
-            </p>
-          </div>
-          <div class="featured-meta">
-            <a
-              class="btn btn-primary"
-              href="https://apps.apple.com/app/id6845697363"
-              rel="noopener noreferrer"
-            >
-              App Store &rarr;
-            </a>
-            <span class="featured-platform">v1.0 &middot; iPhone &amp; iPad</span>
-          </div>
-        </div>
-      </section>
-
-      <section id="catalog" class="catalog">
+      <section class="intro">
         <div class="container">
-          <div class="catalog-head">
-            <div>
-              <h2>Product Index</h2>
-              <p class="catalog-sub">Everything currently shipping or in active build across our two monorepos.</p>
-            </div>
-            <div class="filters" role="group" aria-label="Filter catalog">
-              <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All (22)</button>
-              <button class="filter-btn" type="button" data-filter="game" aria-pressed="false">Games (9)</button>
-              <button class="filter-btn" type="button" data-filter="app" aria-pressed="false">Apps (13)</button>
-            </div>
-          </div>
-
-          <ol class="index-list">
-            <!-- Games (9) -->
-            <li class="index-row" data-category="game">
-              <span class="idx-num">01</span>
-              <span class="idx-name"><a href="https://apps.apple.com/app/id6845697363" rel="noopener noreferrer">KikoDraw</a></span>
-              <span class="idx-desc">Offline, ad-free coloring and drawing studio for toddlers and kids.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state is-live">Live &middot; iOS</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">02</span>
-              <span class="idx-name">RivaGoal</span>
-              <span class="idx-desc">Bilingual 1v1 and party football trivia with live rooms and challenges.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">03</span>
-              <span class="idx-name">Cinevar</span>
-              <span class="idx-desc">Movie and TV trivia party game for quick group rounds.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">04</span>
-              <span class="idx-name">Fawazer</span>
-              <span class="idx-desc">Riddle and brainteaser game designed for Arabic, Hebrew, and English play.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">05</span>
-              <span class="idx-name">Impostor</span>
-              <span class="idx-desc">Social deduction party game with localized word packs.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">06</span>
-              <span class="idx-name">Word Duel</span>
-              <span class="idx-desc">Fast head-to-head word battles across languages.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">07</span>
-              <span class="idx-name">Card Hub</span>
-              <span class="idx-desc">Tarneeb, Jackaroo, Baloot, and trivia battle under one table.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">08</span>
-              <span class="idx-name">Party Game</span>
-              <span class="idx-desc">Pass-the-phone topic packs built for living rooms and road trips.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="game">
-              <span class="idx-num">09</span>
-              <span class="idx-name">Word Game</span>
-              <span class="idx-desc">Daily five-letter Arabic word puzzle with streaks and sharing.</span>
-              <span class="idx-cat">Game</span>
-              <span class="idx-state">In build</span>
-            </li>
-
-            <!-- Apps (13) -->
-            <li class="index-row" data-category="app">
-              <span class="idx-num">10</span>
-              <span class="idx-name">Theory Test Israel</span>
-              <span class="idx-desc">Driving theory exam prep with localized study and mock tests.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">11</span>
-              <span class="idx-name">Psychometric Arabic</span>
-              <span class="idx-desc">Diagnostic prep for the Israeli psychometric and Amirnet exams.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">12</span>
-              <span class="idx-name">Driving Theory Abroad</span>
-              <span class="idx-desc">Arabic driving theory packs for international licensing exams.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">13</span>
-              <span class="idx-name">E-Bike A3</span>
-              <span class="idx-desc">Focused prep for Israel's electric bike and scooter theory test.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">14</span>
-              <span class="idx-name">Skipper Exam</span>
-              <span class="idx-desc">Boat skipper theory companion shell and study checklist.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">15</span>
-              <span class="idx-name">Citizenship US</span>
-              <span class="idx-desc">Civics study drills and practice tests for the U.S. naturalization exam.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">16</span>
-              <span class="idx-name">Citizenship AU</span>
-              <span class="idx-desc">Practice questions and study flow for the Australian citizenship test.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">17</span>
-              <span class="idx-name">Car Check</span>
-              <span class="idx-desc">Quick vehicle lookup and inspection details by license plate.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">18</span>
-              <span class="idx-name">Shift Tracker</span>
-              <span class="idx-desc">Fast shift logging, overtime math, and monthly pay estimates.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">19</span>
-              <span class="idx-name">Calorie Counter</span>
-              <span class="idx-desc">Meal and macro logging tuned for Middle Eastern and Israeli dishes.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">20</span>
-              <span class="idx-name">Baby Sleep</span>
-              <span class="idx-desc">White noise, gentle loops, and Arabic lullabies for bedtime routines.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">21</span>
-              <span class="idx-name">Azkar</span>
-              <span class="idx-desc">Daily remembrance collections and clean prayer time schedules.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-            <li class="index-row" data-category="app">
-              <span class="idx-num">22</span>
-              <span class="idx-name">Spin Wheel</span>
-              <span class="idx-desc">Simple customizable decision wheel for groups, classrooms, and picks.</span>
-              <span class="idx-cat">App</span>
-              <span class="idx-state">In build</span>
-            </li>
-          </ol>
+          <h1>Safir Labs</h1>
+          <p>Mobile apps and games for iOS and Android.</p>
         </div>
       </section>
 
-      <section class="studio-band">
-        <div class="container studio-grid">
-          <div>
-            <h2>How we build</h2>
-            <p>
-              Small studio, high output. Every product is designed for native
-              RTL and LTR parity from day one—so Arabic, Hebrew, and English all
-              feel first-class rather than bolted on afterward.
-            </p>
+      <section class="featured" aria-label="Featured app">
+        <div class="container">
+          <div class="featured-card">
+            <div class="featured-info">
+              <img
+                class="featured-icon"
+                src="./assets/icons/kikodraw.png"
+                alt="KikoDraw app icon"
+                width="72"
+                height="72"
+              />
+              <div class="featured-text">
+                <h2>KikoDraw</h2>
+                <p>Kids coloring &amp; drawing studio &middot; Offline, ad-free</p>
+              </div>
+            </div>
+
+            <div class="store-row">
+              <a
+                class="store-btn store-btn-live"
+                href="https://apps.apple.com/app/id6845697363"
+                rel="noopener noreferrer"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43Zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45Z"/>
+                </svg>
+                <span>App Store</span>
+              </a>
+              <span class="store-btn store-btn-soon" aria-label="Google Play coming soon">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M3.61 1.81A1.6 1.6 0 0 0 3 3.06v17.88a1.6 1.6 0 0 0 .61 1.25l.07.06 10.02-10.02v-.24L3.68 1.75l-.07.06Zm13.43 13.43-3.34-3.34v-.24l3.34-3.34.08.04 3.95 2.25c1.13.64 1.13 1.69 0 2.33l-3.95 2.25-.08.05Zm-3.41-3.41L3.68 22.25c.38.4.99.45 1.69.05l11.67-6.63-3.41-3.84Zm0-.24 3.41-3.84L5.37 1.7c-.7-.4-1.31-.35-1.69.05l9.95 9.84Z"/>
+                </svg>
+                <span>Google Play &middot; Soon</span>
+              </span>
+            </div>
           </div>
-          <ul class="social-list" aria-label="Links">
-            <li>
-              <a href="https://github.com/safirlabs" rel="noopener noreferrer">
-                <span>GitHub</span>
-                <span class="handle">github.com/safirlabs</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.instagram.com/safirlabs/" rel="noopener noreferrer">
-                <span>Instagram</span>
-                <span class="handle">@safirlabs</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.tiktok.com/@safirlabs" rel="noopener noreferrer">
-                <span>TikTok</span>
-                <span class="handle">@safirlabs</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://www.youtube.com/@SafirLabs" rel="noopener noreferrer">
-                <span>YouTube</span>
-                <span class="handle">@SafirLabs</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/safirlabsapp" rel="noopener noreferrer">
-                <span>X</span>
-                <span class="handle">@safirlabsapp</span>
-              </a>
-            </li>
-          </ul>
+        </div>
+      </section>
+
+      <section class="shelf" aria-labelledby="games-heading">
+        <div class="container">
+          <div class="shelf-header">
+            <h2 id="games-heading">Games</h2>
+            <span>Coming soon</span>
+          </div>
+          <div class="icon-grid">
+            <div class="app-tile">
+              <img src="./assets/icons/rivagoal.png" alt="RivaGoal" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">RivaGoal</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/cinevar.png" alt="Cinevar" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Cinevar</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/fawazer.png" alt="Fawazer" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Fawazer</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/impostor.png" alt="Impostor" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Impostor</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/word-duel.png" alt="Word Duel" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Word Duel</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/card-hub.png" alt="Card Hub" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Card Hub</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/party-game.png" alt="Party Game" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Party Game</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/word-game.png" alt="Word Game" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Word Game</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="shelf" aria-labelledby="apps-heading">
+        <div class="container">
+          <div class="shelf-header">
+            <h2 id="apps-heading">Apps</h2>
+            <span>Coming soon</span>
+          </div>
+          <div class="icon-grid">
+            <div class="app-tile">
+              <img src="./assets/icons/theory-test-israel.png" alt="Theory Test Israel" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Theory Test</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/psychometric-arabic.png" alt="Psychometric Arabic" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Psychometric</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/driving-theory-abroad.png" alt="Driving Theory" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Driving Theory</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/skipper-exam.png" alt="Skipper Exam" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Skipper Exam</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/citizenship-us.png" alt="Citizenship US" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Citizenship US</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/car-check.png" alt="Car Check" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Car Check</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/shift-tracker.png" alt="Shift Tracker" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Shift Tracker</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/calorie-counter.png" alt="Calorie Counter" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Calorie Counter</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/baby-sleep.png" alt="Baby Sleep" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Baby Sleep</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/azkar.png" alt="Azkar" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Azkar</span>
+            </div>
+            <div class="app-tile">
+              <img src="./assets/icons/spin-wheel.png" alt="Spin Wheel" width="76" height="76" loading="lazy" />
+              <span class="app-tile-name">Spin Wheel</span>
+            </div>
+          </div>
         </div>
       </section>
     </main>
@@ -359,26 +234,12 @@
       <div class="container footer-inner">
         <div>&copy; 2026 Safir Labs</div>
         <div class="footer-links">
-          <a href="./llms.txt">llms.txt</a>
           <a href="./privacy.html">Privacy</a>
           <a href="./support.html">Support</a>
-          <a href="mailto:support@safirlabs.com">support@safirlabs.com</a>
+          <a href="mailto:hello@safirlabs.com">hello@safirlabs.com</a>
+          <a href="./llms.txt">llms.txt</a>
         </div>
       </div>
     </footer>
-
-    <script>
-      const buttons = document.querySelectorAll(".filter-btn");
-      const rows = document.querySelectorAll(".index-row");
-      buttons.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const filter = btn.dataset.filter;
-          buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-          rows.forEach((row) => {
-            row.hidden = filter !== "all" && row.dataset.category !== filter;
-          });
-        });
-      });
-    </script>
   </body>
 </html>
