@@ -120,12 +120,9 @@
                 </svg>
                 <span>App Store</span>
               </a>
-              <span class="store-btn store-btn-soon" aria-label="Google Play coming soon">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                  <path d="M3.61 1.81A1.6 1.6 0 0 0 3 3.06v17.88a1.6 1.6 0 0 0 .61 1.25l.07.06 10.02-10.02v-.24L3.68 1.75l-.07.06Zm13.43 13.43-3.34-3.34v-.24l3.34-3.34.08.04 3.95 2.25c1.13.64 1.13 1.69 0 2.33l-3.95 2.25-.08.05Zm-3.41-3.41L3.68 22.25c.38.4.99.45 1.69.05l11.67-6.63-3.41-3.84Zm0-.24 3.41-3.84L5.37 1.7c-.7-.4-1.31-.35-1.69.05l9.95 9.84Z"/>
-                </svg>
-                <span>Google Play &middot; Soon</span>
-              </span>
+              <a class="store-btn store-btn-soon" style="cursor:pointer;" href="./kikodraw/">
+                <span>Details</span>
+              </a>
             </div>
           </div>
         </div>
@@ -306,7 +303,8 @@
             "Tactile coloring scenes, stickers, and free drawing",
             "Parent-gated controls for calm, safe play"
           ],
-          ios: "https://apps.apple.com/app/id6845697363"
+          ios: "https://apps.apple.com/app/id6845697363",
+          page: "./kikodraw/"
         },
         rivagoal: {
           name: "RivaGoal",
@@ -328,6 +326,7 @@
           status: "Coming soon",
           langs: "AR · HE · EN",
           desc: "Movie and TV trivia party game built for quick rounds with friends and family.",
+          page: "./cinevar/",
           features: [
             "Curated film and series packs",
             "Quick couch rounds or solo play",
@@ -367,6 +366,7 @@
           status: "Coming soon",
           langs: "AR · HE · EN",
           desc: "Head-to-head word battles that reward speed, vocabulary, and sharp thinking.",
+          page: "./wordduel/",
           features: [
             "Fast competitive rounds",
             "Balanced word lists across languages",
@@ -589,11 +589,12 @@
             dlgFeatures.appendChild(li);
           });
 
-          dlgStores.innerHTML = item.ios
+          dlgStores.innerHTML = (item.ios
             ? '<a class="store-btn store-btn-live" href="' + item.ios + '" rel="noopener noreferrer">' + APPLE_SVG + '<span>App Store</span></a>' +
               '<span class="store-btn store-btn-soon">' + PLAY_SVG + '<span>Soon</span></span>'
             : '<span class="store-btn store-btn-soon">' + APPLE_SVG + '<span>iOS &middot; Soon</span></span>' +
-              '<span class="store-btn store-btn-soon">' + PLAY_SVG + '<span>Android &middot; Soon</span></span>';
+              '<span class="store-btn store-btn-soon">' + PLAY_SVG + '<span>Android &middot; Soon</span></span>') +
+            (item.page ? '<a class="store-btn store-btn-soon" style="cursor:pointer;" href="' + item.page + '"><span>Page &rarr;</span></a>' : '');
 
           dialog.showModal();
         });
