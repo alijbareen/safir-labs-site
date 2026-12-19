@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4096 2304" width="4096" height="2304" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.30"/>
+      <stop offset="55%" stop-color="#0F172A" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090C12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="accentGlow" cx="72%" cy="68%" r="35%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#090C12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Solid deep obsidian background -->
+  <rect width="4096" height="2304" fill="#090C12"/>
+  <rect width="4096" height="2304" fill="url(#bgGlow)"/>
+  <rect width="4096" height="2304" fill="url(#accentGlow)"/>
+
+  <!-- Subtle minimalist grid lines -->
+  <g stroke="#38BDF8" stroke-opacity="0.06" stroke-width="2">
+    <line x1="0" y1="576" x2="4096" y2="576"/>
+    <line x1="0" y1="1152" x2="4096" y2="1152"/>
+    <line x1="0" y1="1728" x2="4096" y2="1728"/>
+    <line x1="1024" y1="0" x2="1024" y2="2304"/>
+    <line x1="2048" y1="0" x2="2048" y2="2304"/>
+    <line x1="3072" y1="0" x2="3072" y2="2304"/>
+  </g>
+
+  <!-- Centered lockup -->
+  <g transform="translate(1070, 820)">
+    <!-- Faceted sapphire emblem -->
+    <g transform="translate(0, 20) scale(4.6)">
+      <polygon points="64,10 112,50 64,118 16,50" fill="#2563EB"/>
+      <polygon points="64,10 42,50 16,50" fill="#38BDF8"/>
+      <polygon points="64,10 86,50 42,50" fill="#60A5FA"/>
+      <polygon points="64,10 112,50 86,50" fill="#1D4ED8"/>
+      <polygon points="16,50 42,50 64,118" fill="#1E40AF"/>
+      <polygon points="42,50 86,50 64,118" fill="#2563EB"/>
+      <polygon points="86,50 112,50 64,118" fill="#172554"/>
+      <polygon points="64,10 42,50 64,44" fill="#BAE6FD" fill-opacity="0.35"/>
+    </g>
+    <!-- Wordmark -->
+    <text x="640" y="340" font-family="Plus Jakarta Sans, Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="290" letter-spacing="-8">
+      <tspan font-weight="700" fill="#F4F7FB">Safir</tspan>
+      <tspan dx="46" font-weight="400" fill="#38BDF8">Labs</tspan>
+    </text>
+    <text x="650" y="455" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="68" letter-spacing="1.5" fill="#94A3B8">
+      Apps, games &amp; everything next.
+    </text>
+  </g>
+</svg>
