@@ -278,6 +278,12 @@ main {
 }
 
 .app-tile {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -295,7 +301,8 @@ main {
   transition: transform 160ms ease, box-shadow 160ms ease;
 }
 
-.app-tile:hover img {
+.app-tile:hover img,
+.app-tile:focus-visible img {
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1), 0 0 0 1px rgba(0, 0, 0, 0.08);
 }
@@ -312,6 +319,135 @@ main {
   font-size: 0.72rem;
   color: var(--faint);
   margin-top: -0.35rem;
+}
+
+/* Native App Detail Dialog */
+.app-dialog {
+  inline-size: min(100% - 2rem, 460px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.16);
+}
+
+.app-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+.app-dialog::backdrop {
+  background: rgba(17, 17, 17, 0.36);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.dialog-body {
+  position: relative;
+  padding: 1.75rem;
+}
+
+.dialog-close {
+  position: absolute;
+  inset-block-start: 1.15rem;
+  inset-inline-end: 1.15rem;
+  inline-size: 2rem;
+  block-size: 2rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.15rem;
+  line-height: 1;
+  transition: color 140ms ease, background-color 140ms ease;
+}
+
+.dialog-close:hover {
+  color: var(--ink);
+  background: rgba(17, 17, 17, 0.06);
+}
+
+.dialog-head {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-inline-end: 2.25rem;
+  margin-bottom: 1.1rem;
+}
+
+.dialog-icon {
+  inline-size: 4rem;
+  block-size: 4rem;
+  border-radius: 15px;
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
+.dialog-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+}
+
+.dialog-meta {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--faint);
+}
+
+.dialog-meta .is-live {
+  color: #0f766e;
+  font-weight: 550;
+}
+
+.dialog-desc {
+  margin: 0 0 1rem;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #3a3a3c;
+  text-wrap: pretty;
+}
+
+.dialog-features {
+  margin: 0 0 1.4rem;
+  padding: 0.9rem 1rem 0.9rem 2rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 0.86rem;
+  color: #3a3a3c;
+}
+
+.dialog-features li + li {
+  margin-top: 0.35rem;
+}
+
+.dialog-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.dialog-links {
+  display: flex;
+  gap: 0.9rem;
+  font-size: 0.78rem;
+  color: var(--faint);
+}
+
+.dialog-links a:hover {
+  color: var(--ink);
 }
 
 /* Sub-pages (privacy / support) */
