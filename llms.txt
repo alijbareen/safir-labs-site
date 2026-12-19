@@ -16,8 +16,7 @@
 - AI-powered tools and workflows
 
 ## Products
-<!-- Add each launched app/game below with a 1-line summary and store links -->
-- Update this section as apps and games are published under Safir Labs.
+- **KikoDraw: Kids Coloring Book** (iOS, Live): Kid-friendly coloring book app for iPhone and iPad. App Store: https://apps.apple.com/app/id6845697363
 
 ## Social & Profiles
 - GitHub: https://github.com/safirlabs
