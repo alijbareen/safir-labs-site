@@ -158,6 +158,36 @@
         </div>
       </section>
 
+      <section class="cs-section" aria-labelledby="pricing-heading">
+        <div class="container">
+          <div class="cs-section-head">
+            <h2 id="pricing-heading" data-i18n="pricingHeading">תמחור ותקופת ניסיון</h2>
+            <p data-i18n="pricingSub">מתחילים בניסיון אמיתי על המספר העסקי שלך לפני כל התחייבות.</p>
+          </div>
+
+          <div class="cs-pricing-card">
+            <div class="cs-pricing-main">
+              <span class="cs-pricing-pill" data-i18n="pricingBadge">14 יום ניסיון</span>
+              <h3 data-i18n="pricingTitle">מחיר מותאם בשיחת ההדגמה</h3>
+              <p data-i18n="pricingBody">
+                אין מחירון קבוע בשלב זה — בשיחת ההדגמה נתאים חבילה פשוטה לפי היקף הפניות והשירותים של העסק שלך, לאחר 14 ימי ניסיון.
+              </p>
+            </div>
+            <div class="cs-pricing-actions">
+              <a
+                class="store-btn store-btn-live"
+                id="pricing-demo-btn"
+                href="mailto:hello@safirlabs.com?subject=ClickStore%20Demo"
+                data-i18n="bookDemo"
+              >
+                קביעת הדגמה
+              </a>
+              <span class="cs-cta-note" data-i18n="pricingNote">ללא כרטיס אשראי מראש</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section class="cs-section" aria-labelledby="demo-heading">
         <div class="container">
           <div class="cs-cta-box">
@@ -257,6 +287,13 @@
             s3Title: "מענה ותורים באוטומט",
             s3Body:
               "כל ליד חדש מקבל מענה מיידי, תיאום תור והתראה אליך — בלי לאבד לקוחות בערב או בסופ״ש.",
+            pricingHeading: "תמחור ותקופת ניסיון",
+            pricingSub: "מתחילים בניסיון אמיתי על המספר העסקי שלך לפני כל התחייבות.",
+            pricingBadge: "14 יום ניסיון",
+            pricingTitle: "מחיר מותאם בשיחת ההדגמה",
+            pricingBody:
+              "אין מחירון קבוע בשלב זה — בשיחת ההדגמה נתאים חבילה פשוטה לפי היקף הפניות והשירותים של העסק שלך, לאחר 14 ימי ניסיון.",
+            pricingNote: "ללא כרטיס אשראי מראש",
             bottomTitle: "רוצים לראות את ClickStore בפעולה?",
             bottomSub:
               "נדגים לכם בלייב איך העסק שלכם יכול לענות ללקוחות בעברית ובערבית ולסגור יותר תורים.",
@@ -301,6 +338,13 @@
             s3Title: "ردود وحجوزات تلقائية",
             s3Body:
               "كل عميل جديد يحصل على رد فوري وحجز موعد وتنبيه مباشر لك — دون خسارة عملاء بعد الدوام أو في عطلة نهاية الأسبوع.",
+            pricingHeading: "الأسعار وفترة التجربة",
+            pricingSub: "ابدأ بتجربة عملية على رقم عملك قبل أي التزام.",
+            pricingBadge: "تجربة 14 يوم",
+            pricingTitle: "الأسعار تُحدد في العرض التجريبي",
+            pricingBody:
+              "لا توجد أسعار ثابتة حالياً — خلال العرض التجريبي نختار الباقة المناسبة لحجم الرسائل وخدمات محلك بعد تجربة لمدة 14 يوماً.",
+            pricingNote: "بدون بطاقة ائتمان مسبقاً",
             bottomTitle: "هل تريد رؤية ClickStore على أرض الواقع؟",
             bottomSub:
               "سنعرض لك عملياً كيف يمكن لعملك الرد بالعربية والعبرية وتحويل المحادثات إلى حجوزات مؤكدة.",
@@ -345,6 +389,13 @@
             s3Title: "Auto-reply & convert",
             s3Body:
               "Every new lead gets an instant answer, booking flow, and owner notification — even after hours or on weekends.",
+            pricingHeading: "Pricing & trial",
+            pricingSub: "Start with a hands-on trial on your business number before committing.",
+            pricingBadge: "14-day trial",
+            pricingTitle: "Pricing on the demo",
+            pricingBody:
+              "No fixed tiers published yet — during your demo call we'll share simple pricing tailored to your message volume and business setup after a 14-day trial.",
+            pricingNote: "No credit card upfront",
             bottomTitle: "Want to see ClickStore live?",
             bottomSub:
               "We'll walk you through how your business can answer in Hebrew and Arabic and turn WhatsApp chats into booked jobs.",
@@ -358,6 +409,7 @@
 
         const buttons = document.querySelectorAll(".lang-btn[data-lang]");
         const heroBtn = document.getElementById("hero-demo-btn");
+        const pricingBtn = document.getElementById("pricing-demo-btn");
         const bottomBtn = document.getElementById("bottom-demo-btn");
 
         function applyLang(lang) {
@@ -373,6 +425,7 @@
 
           const mailHref = "mailto:hello@safirlabs.com?subject=" + encodeURIComponent(dict.mailSubject);
           if (heroBtn) heroBtn.href = mailHref;
+          if (pricingBtn) pricingBtn.href = mailHref;
           if (bottomBtn) bottomBtn.href = mailHref;
 
           buttons.forEach((btn) => {
