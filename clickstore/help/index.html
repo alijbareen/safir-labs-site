@@ -154,10 +154,10 @@
                 <h3>מה הבוט עונה ומתי הוא שותק?</h3>
                 <ul>
                   <li><strong>עונה אוטומטית:</strong> מזהה את שפת הלקוח (עברית, ערבית או אנגלית), עונה על שאלות נפוצות מהחבילה, ואוסף פרטי פנייה (intake) שאלה אחר שאלה. בחבילת <code>retail</code> הודעות שלא נענו בחבילה מועברות לסוכן ה-AI (אם מוגדר מפתח OpenAI).</li>
-                  <li><strong>שותק אוטומטית:</strong> אם חשבון הוואטסאפ לא במצב <code>ACTIVE</code>; אם בעל העסק ענה ידנית מאפליקציית WhatsApp Business בטלפון (מפעיל השהיה אוטומטית ל-60 דקות כברירת מחדל ב-<code>WA_HUMAN_TAKEOVER_MINUTES</code>); או אם הבוט הושתק גלובלית (<code>ai_muted</code>) או למספר מסוים (<code>muted_phones</code>).</li>
+                  <li><strong>שותק אוטומטית:</strong> אם חשבון הוואטסאפ לא במצב <code>ACTIVE</code>; אם בעל העסק ענה ידנית מאפליקציית WhatsApp Business בטלפון (מפעיל השהיה אוטומטית לפי <code>WA_HUMAN_TAKEOVER_MINUTES</code> — כרגע 60 דקות בקוד, מתוכנן להשתנות ל-4 שעות כברירת מחדל, ניתן לכיוון); או אם הבוט הושתק גלובלית (<code>ai_muted</code>) או למספר מסוים (<code>muted_phones</code>).</li>
                 </ul>
                 <h3>איך משהים או מכבים את הבוט?</h3>
-                <p>שליחת הודעה ידנית מהאפליקציה בטלפון עוצרת את הבוט לאותו לקוח למשך 60 דקות. בנוסף ניתן להפעיל השתקה (<code>ai_muted</code> / <code>muted_phones</code>) או לנתק את החשבון (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> המיקום המדויק של כפתור ההשתקה בלוח הניהול.</p>
+                <p>שליחת הודעה ידנית מהאפליקציה בטלפון עוצרת את הבוט לאותו לקוח למשך הזמן המוגדר (כרגע 60 דקות בקוד, ניתן לכיוון). בנוסף ניתן להפעיל השתקה (<code>ai_muted</code> / <code>muted_phones</code>) או לנתק את החשבון (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> המיקום המדויק של כפתור ההשתקה בלוח הניהול.</p>
               `,
               leads: `
                 <h2>3. לידים ושלבי הטיפול (Pipeline)</h2>
@@ -259,10 +259,10 @@
                 <h3>شو البوت بجاوب ومتى بسكت؟</h3>
                 <ul>
                   <li><strong>بجاوب تلقائياً:</strong> بيتعرف ع لغة الزبون (عربي، عبري، إنجليزي)، بجاوب ع الأسئلة الشائعة بالباقة، وبجمع التفاصيل سؤال ورا سؤال. بباقة <code>retail</code> الرسائل اللي ما إلها جواب جاهز بتتحول لوكيل الذكاء الاصطناعي (إذا مفتاح OpenAI مضاف).</li>
-                  <li><strong>بسكت تلقائياً:</strong> إذا الحساب مش <code>ACTIVE</code>؛ إذا صاحب العمل رد يدوياً من تطبيق WhatsApp Business ع التلفون (بتوقف البوت تلقائياً 60 دقيقة حسب <code>WA_HUMAN_TAKEOVER_MINUTES</code>)؛ أو إذا تم كتم البوت عاماً (<code>ai_muted</code>) أو لرقم معيّن (<code>muted_phones</code>).</li>
+                  <li><strong>بسكت تلقائياً:</strong> إذا الحساب مش <code>ACTIVE</code>؛ إذا صاحب العمل رد يدوياً من تطبيق WhatsApp Business ع التلفون (بتوقف البوت تلقائياً حسب <code>WA_HUMAN_TAKEOVER_MINUTES</code> — حالياً 60 دقيقة بالكود وقابل للتعديل، مع خطة لرفعه لـ 4 ساعات)؛ أو إذا تم كتم البوت عاماً (<code>ai_muted</code>) أو لرقم معيّن (<code>muted_phones</code>).</li>
                 </ul>
                 <h3>كيف بتوقّف البوت مؤقتاً؟</h3>
-                <p>أي رد يدوي من تطبيق الهاتف بوقف البوت لهالزبون 60 دقيقة. كمان بتقدر تكتمه (<code>ai_muted</code> / <code>muted_phones</code>) أو تفصل الربط (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> مكان زر الكتم الدقيق بلوحة التحكم.</p>
+                <p>أي رد يدوي من تطبيق الهاتف بوقف البوت لهالزبون للمدة المحددة (حالياً 60 دقيقة بالكود، قابلة للتعديل). كمان بتقدر تكتمه (<code>ai_muted</code> / <code>muted_phones</code>) أو تفصل الربط (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> مكان زر الكتم الدقيق بلوحة التحكم.</p>
               `,
               leads: `
                 <h2>3. الليدات ومراحل المتابعة (Pipeline)</h2>
@@ -362,10 +362,10 @@
                 <h3>What the bot answers &amp; when it stays quiet</h3>
                 <ul>
                   <li><strong>Answers automatically:</strong> Detects customer language (Hebrew, Arabic, English), answers pack FAQs, and runs one-question-at-a-time intake. In <code>retail</code>, unmatched messages fall back to the OpenAI sales agent if configured.</li>
-                  <li><strong>Stays quiet:</strong> When the account is not <code>ACTIVE</code>; when the owner replies manually from the WhatsApp Business mobile app (automatic 60-minute hold via <code>WA_HUMAN_TAKEOVER_MINUTES</code>); or when muted via <code>ai_muted</code> or <code>muted_phones</code>.</li>
+                  <li><strong>Stays quiet:</strong> When the account is not <code>ACTIVE</code>; when the owner replies manually from the WhatsApp Business mobile app (automatic hold via <code>WA_HUMAN_TAKEOVER_MINUTES</code> — currently 60 min in code, adjustable, with a planned default of 4 hours); or when muted via <code>ai_muted</code> or <code>muted_phones</code>.</li>
                 </ul>
                 <h3>Pausing the bot</h3>
-                <p>Replying manually from the Business app pauses the bot for that customer for 60 minutes. You can also mute via <code>ai_muted</code> / <code>muted_phones</code> or disconnect the Cloud account (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> exact dashboard UI toggle location for muting.</p>
+                <p>Replying manually from the Business app pauses the bot for that customer for the configured hold window (currently 60 minutes in code, adjustable). You can also mute via <code>ai_muted</code> / <code>muted_phones</code> or disconnect the Cloud account (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> exact dashboard UI toggle location for muting.</p>
               `,
               leads: `
                 <h2>3. Leads &amp; pipeline stages</h2>

@@ -70,11 +70,11 @@ Research on Israeli software tools and WhatsApp bots that local small businesses
 | Dimension | Where ClickStore Wins | Where ClickStore Loses (Today) |
 | :--- | :--- | :--- |
 | **Bilingual Hebrew + Levantine Arabic** | Built-in `he` / `ar` / `en` language detection & natural packs for Israeli SMBs | Most Israeli tools (Calmark, Morning, iCount) are Hebrew/English-first |
-| **WhatsApp Coexistence** | Official Cloud API Embedded Signup + Coexistence (60-min owner takeover when replying from phone) | Invoicing tools (Morning, iCount) have no 2-way bot; Calmark only sends outbound reminders |
+| **WhatsApp Coexistence** | Official Cloud API Embedded Signup + Coexistence (in progress; requires verified Meta Tech Provider / BSP) with owner takeover pause when replying from phone | Invoicing tools (Morning, iCount) have no 2-way bot; Calmark only sends outbound reminders |
 | **Shabbat Mode** | Automatic NOAA solar sunset-to-havdalah gate & outbox deferral per store coordinates | Jewish holiday calendar blocking is still **coming soon** in the gate |
 | **Bookings + Waitlist** | DB-level overlap protection (`EXCLUDE`) + automatic 30-min waitlist offer on cancellation | Calmark has a mature consumer discovery marketplace & deposits/Apple Pay built in |
 | **Invoicing & Accounting** | Hooks exist for Meshulam & Green Invoice (Morning) | Morning, iCount, Base CRM, and Kabblan have mature Tax Authority reporting & expense scanning; ClickStore still needs merchant credentials |
-| **Self-Serve Billing & Polish** | 14-day trial ready | ClickStore subscription checkout is not live yet; CSV export UI & password OTP reset are on the P2 list |
+| **Self-Serve Billing & Polish** | 14-day trial ready (currently via test mode / demo number until Meta is live) | ClickStore subscription checkout is not live yet; CSV export UI & password OTP reset are on the P2 list |
 
 ---
 
@@ -87,7 +87,7 @@ Research on Israeli software tools and WhatsApp bots that local small businesses
 2. **Base CRM:**
    - *"Base CRM is super affordable for keeping client cards and invoices in one place."*
    - *"It lets you click to send a PDF to WhatsApp, but it won't reply for you when you're on a ladder or under a sink."*
-   - *"ClickStore sits in front on your WhatsApp number, qualifies the lead in Hebrew or Arabic, and stops when you reply from your phone."*
+   - *"ClickStore sits in front on your WhatsApp number, qualifies the lead in Hebrew or Arabic, and pauses automatically when you reply from your phone (configurable, e.g. 4 hours)."*
 3. **Calmark:**
    - *"Calmark is solid for salon calendars, and on their higher tiers it sends reminders."*
    - *"With ClickStore, you don't pay extra just to unlock WhatsApp or get stuck on a 300-message cap — your number stays in your WhatsApp Business app and answers in both Hebrew and Arabic."*
@@ -103,7 +103,7 @@ Research on Israeli software tools and WhatsApp bots that local small businesses
 6. **Glassix / Commbox / Gambot / Local Bots:**
    - *"Tools like Commbox or Glassix are built for 20-seat call centers, and agency bots often charge thousands of shekels just to set up."*
    - *"ClickStore gives you a ready-made Hebrew and Arabic assistant for your trade in 10 minutes, with Shabbat mode built in."*
-   - *"You can try it on your own number for 14 days before paying a shekel."*
+   - *"You can try it for 14 days in test mode or on our demo number before paying a shekel."*
 
 ---
 
