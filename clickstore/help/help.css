@@ -1,0 +1,198 @@
+/* ClickStore Help Center — extends ../../styles.css and ../clickstore.css */
+
+.help-nav-link {
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+  transition: color 140ms ease;
+}
+
+.help-nav-link:hover {
+  color: var(--ink);
+}
+
+.help-hero {
+  padding-block: clamp(2.25rem, 5vw, 3.5rem) clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.help-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-block-end: 0.9rem;
+}
+
+.help-breadcrumb a:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.help-hero h1 {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.85rem, 1.35rem + 1.8vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+
+.help-hero p {
+  margin: 0 0 1.4rem;
+  font-size: 1rem;
+  color: var(--muted);
+  max-inline-size: 56ch;
+  text-wrap: pretty;
+}
+
+.help-search-wrap {
+  position: relative;
+  max-inline-size: 480px;
+}
+
+.help-search-input {
+  inline-size: 100%;
+  min-block-size: 2.9rem;
+  padding-block: 0.6rem;
+  padding-inline: 2.6rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.95rem;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.help-search-input:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.help-search-icon {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 0.85rem;
+  transform: translateY(-50%);
+  color: var(--faint);
+  pointer-events: none;
+}
+
+.help-search-count {
+  margin: 0.65rem 0 0;
+  font-size: 0.83rem;
+  color: var(--faint);
+}
+
+.help-toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-block: 0 1.75rem;
+}
+
+.help-toc a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 0.83rem;
+  color: var(--muted);
+  transition: border-color 140ms ease, color 140ms ease;
+}
+
+.help-toc a:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.help-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  padding-block-end: 3rem;
+}
+
+.help-article {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  scroll-margin-top: 5.5rem;
+}
+
+.help-article[hidden] {
+  display: none;
+}
+
+.help-article h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+.help-article h3 {
+  margin: 1.1rem 0 0.35rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.help-article p,
+.help-article li {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: #3a3a3c;
+  text-wrap: pretty;
+}
+
+.help-article p {
+  margin: 0 0 0.65rem;
+}
+
+.help-article ul {
+  margin: 0 0 0.65rem;
+  padding-inline-start: 1.25rem;
+}
+
+.help-article li + li {
+  margin-top: 0.3rem;
+}
+
+.help-article code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.86em;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  padding: 0.08rem 0.35rem;
+}
+
+.help-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.12rem 0.5rem;
+  border-radius: 6px;
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
+  color: var(--muted);
+  vertical-align: middle;
+}
+
+.help-empty {
+  background: var(--surface);
+  border: 1px dashed var(--line-strong);
+  border-radius: 16px;
+  padding: 2rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+.help-empty[hidden] {
+  display: none;
+}
