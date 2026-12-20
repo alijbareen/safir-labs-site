@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClickStore — מצגת היכרות | Safir Labs</title>
+    <meta name="description" content="מצגת קצרה של ClickStore לעסקים קטנים בישראל — עברית וערבית." />
+    <meta name="theme-color" content="#FAF9F7" />
+    <link rel="canonical" href="https://safirlabs.com/clickstore/pitch/" />
+    <link rel="icon" type="image/svg+xml" href="../../assets/safir-mark.svg" />
+    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../clickstore.css" />
+    <link rel="stylesheet" href="./pitch.css" />
+  </head>
+  <body>
+    <div class="pitch-shell">
+      <header class="pitch-bar">
+        <a class="brand" href="../">
+          <img class="brand-mark" src="../../assets/safir-mark.svg" alt="" width="24" height="24" />
+          <span>ClickStore</span>
+        </a>
+
+        <div class="pitch-bar-right">
+          <div class="lang-switch" role="group" aria-label="בחירת שפה">
+            <button class="lang-btn" type="button" data-lang="he" aria-pressed="true">עברית</button>
+            <button class="lang-btn" type="button" data-lang="ar" aria-pressed="false">العربية</button>
+          </div>
+          <a class="nav-mail" href="../" data-i18n="backLink" style="border-inline-start: 0; padding-inline-start: 0;">לעמוד המוצר</a>
+        </div>
+      </header>
+
+      <main class="pitch-stage" id="pitch-stage" tabindex="0" aria-live="polite">
+        <section class="pitch-slide" data-slide="0"></section>
+        <section class="pitch-slide" data-slide="1" hidden></section>
+        <section class="pitch-slide" data-slide="2" hidden></section>
+        <section class="pitch-slide" data-slide="3" hidden></section>
+        <section class="pitch-slide" data-slide="4" hidden></section>
+        <section class="pitch-slide" data-slide="5" hidden></section>
+        <section class="pitch-slide" data-slide="6" hidden></section>
+        <section class="pitch-slide" data-slide="7" hidden></section>
+        <section class="pitch-slide" data-slide="8" hidden></section>
+      </main>
+
+      <footer class="pitch-foot">
+        <div class="pitch-nav">
+          <button class="pitch-btn" id="prev-btn" type="button"></button>
+          <button class="pitch-btn" id="next-btn" type="button"></button>
+        </div>
+        <div class="pitch-counter" id="slide-counter">1 / 9</div>
+        <div class="pitch-hint" data-i18n="hint">חצים במקלדת או החלקה במסך</div>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        const DECK = {
+          he: {
+            title: "ClickStore — מצגת היכרות | Safir Labs",
+            backLink: "לעמוד המוצר",
+            prev: "הקודם",
+            next: "הבא",
+            hint: "חצים במקלדת או החלקה במסך",
+            slides: [
+              `
+                <span class="pitch-kicker">Safir Labs · ישראל</span>
+                <h1>ClickStore — עוזר הוואטסאפ של העסק שלך</h1>
+                <p class="pitch-lead">מענה אוטומטי בעברית ובערבית, איסוף פניות, תיאום תורים ומצב שבת — על מספר הוואטסאפ העסקי הקיים שלך.</p>
+                <p style="margin:0; color:var(--faint); font-size:0.9rem;">בנוי לעסקים מקומיים: טכנאים, מספרות, סוכנויות נסיעות וחנויות.</p>
+              `,
+              `
+                <span class="pitch-kicker">הבעיה</span>
+                <h2>הודעות וואטסאפ שהולכות לאיבוד באמצע יום עבודה</h2>
+                <ul class="pitch-list">
+                  <li>אתה על סולם, מתחת לכיור או עם לקוח — הטלפון מצלצל והודעה נכנסת.</li>
+                  <li>לקוח שולח הודעה ולא מקבל תשובה תוך כמה דקות — ועובר למתחרה הבא.</li>
+                  <li>בערב שוכחים לחזור לחלק מהפניות, ואין מעקב מי קיבל הצעה ומי נסגר.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">הפתרון היום</span>
+                <h2>מה ClickStore עושה בפועל היום</h2>
+                <ul class="pitch-list">
+                  <li><strong>מענה אוטומטי בעברית, ערבית ואנגלית:</strong> זיהוי שפה, שאלות נפוצות ואיסוף פרטי פנייה שלב-אחר-שלב.</li>
+                  <li><strong>חבילות תחום מוכנות:</strong> חנויות (<code>retail</code>), נסיעות (<code>travel</code>), טכנאים (<code>field-techs</code>), מספרות (<code>salons</code>).</li>
+                  <li><strong>WhatsApp Cloud API + Coexistence:</strong> המספר נשאר באפליקציה בטלפון, עם השהיית בוט אוטומטית כשאתה עונה ידנית.</li>
+                  <li><strong>סליקת מנוי עצמית וחסימת חגים אוטומטית:</strong> <span class="pitch-pill-soon">בקרוב (Coming soon)</span></li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">יום בחיי טכנאי מזגנים</span>
+                <h2>בלי ClickStore</h2>
+                <ul class="pitch-list">
+                  <li><strong>10:15</strong> על גג בהתקנה — 3 הודעות וואטסאפ נכנסות ("כמה עולה ניקוי?", "המזגן מטפטף").</li>
+                  <li><strong>13:30</strong> חוזר ללקוחות — שניים כבר קבעו עם טכנאי אחר שענה מהר יותר.</li>
+                  <li><strong>20:00</strong> עובר על צ׳אטים, מנסה לזכור למי שלח הצעת מחיר ולמי עוד לא.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">יום בחיי טכנאי מזגנים</span>
+                <h2>עם ClickStore</h2>
+                <ul class="pitch-list">
+                  <li><strong>10:15</strong> לקוח כותב בעברית או בערבית — הבוט עונה תוך שניות, שואל מה התקלה, באיזו עיר ומבקש תמונה.</li>
+                  <li><strong>10:17</strong> הפנייה נרשמת בלוח הלידים והלקוח בוחר מועד פנוי לביקור.</li>
+                  <li><strong>10:20</strong> כשאתה נכנס לצ׳אט מהנייד ועונה ידנית — הבוט עוצר אוטומטית ל-60 דקות.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">מצב שבת</span>
+                <h2>שבת שקטה בלי לפספס לקוחות</h2>
+                <ul class="pitch-list">
+                  <li>חישוב אוטומטי של כניסת שבת וצאת השבת לפי הקואורדינטות של העסק (<code>Asia/Jerusalem</code>).</li>
+                  <li>הודעה נכנסת בשבת מקבלת מענה מנומס שנחזור במוצאי שבת.</li>
+                  <li>תזכורות והודעות יוצאות מתוזמנות נדחות אוטומטית לאחרי צאת השבת.</li>
+                  <li>חסימה אוטומטית בחגי ישראל: <span class="pitch-pill-soon">בקרוב (Coming soon)</span></li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">תורים ורשימת המתנה</span>
+                <h2>יומן מסודר שמתמלא גם כשמבטלים</h2>
+                <ul class="pitch-list">
+                  <li>הגדרת שירותים (משך + מרווח), אנשי צוות ושעות פעילות אישיות.</li>
+                  <li>מניעת כפל תורים ברמת מסד הנתונים (<code>booking_no_overlap</code>).</li>
+                  <li>תזכורת אוטומטית 24 שעות לפני התור.</li>
+                  <li>כשלקוח מבטל — המערכת מציעה אוטומטית את התור לבא ברשימת ההמתנה לחלון של 30 דקות.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">לידים ופרטיות</span>
+                <h2>סדר מלא בפניות ושמירה על הנתונים</h2>
+                <ul class="pitch-list">
+                  <li><strong>6 שלבים ברורים:</strong> פנייה חדשה → פרטים התקבלו → נשלחה הצעה → נקבע → הושלם (או לא נסגר).</li>
+                  <li><strong>הצפנת נתונים:</strong> טלפונים ושמות מוצפנים ב-<code>AES-256-GCM</code>.</li>
+                  <li><strong>הסרה אוטומטית:</strong> הודעת "הסר" / "إلغاء" / "STOP" מסירה משיווק מיידית.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">הצעד הבא</span>
+                <h2>מתחילים ב-14 ימי ניסיון על המספר שלך</h2>
+                <ul class="pitch-list">
+                  <li>ניסיון של <strong>14 יום</strong> — ללא כרטיס אשראי מראש.</li>
+                  <li>חיבור קצר ב-Embedded Signup (שומרים על המספר באפליקציה בטלפון).</li>
+                  <li>מחיר חודשי מותאם נקבע בשיחת ההדגמה לפי הנפח והצורך שלך.</li>
+                </ul>
+                <div style="margin-top:1.5rem;">
+                  <a class="store-btn store-btn-live" href="mailto:hello@safirlabs.com?subject=ClickStore%20Demo">קביעת הדגמה · hello@safirlabs.com</a>
+                </div>
+              `,
+            ],
+          },
+          ar: {
+            title: "ClickStore — عرض تعريفي | Safir Labs",
+            backLink: "لصفحة المنتج",
+            prev: "السابق",
+            next: "التالي",
+            hint: "الأسهم أو السحب على الشاشة",
+            slides: [
+              `
+                <span class="pitch-kicker">Safir Labs · إسرائيل</span>
+                <h1>ClickStore — مساعد واتساب لعملك</h1>
+                <p class="pitch-lead">ردود تلقائية بالعربي والعبري، جمع تفاصيل الطلبات، حجز المواعيد ووضع السبت — على رقم واتساب للأعمال الحالي تبعك.</p>
+                <p style="margin:0; color:var(--faint); font-size:0.9rem;">مصمم للمحلات والخدمات المحلية: فنيين، صالونات، مكاتب سياحة ومتاجر.</p>
+              `,
+              `
+                <span class="pitch-kicker">المشكلة</span>
+                <h2>رسائل واتساب بتضيع بنص الشغل</h2>
+                <ul class="pitch-list">
+                  <li>إنت على سلم، تحت مغسلة أو مع زبون — التلفون برن ورسالة بتوصل.</li>
+                  <li>الزبون بيبعت رسالة وما بلاقي رد خلال دقايق — فبروح على غيرك.</li>
+                  <li>المسا بتنسى ترد ع الكل، وما في متابعة لمين انبعتلو عرض سعر ومين سكّر.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">الحل اليوم</span>
+                <h2>شو بعمل ClickStore فعلياً اليوم</h2>
+                <ul class="pitch-list">
+                  <li><strong>رد تلقائي بالعربي، العبري والإنجليزي:</strong> بتعرف ع اللغة، بجاوب ع الأسئلة الشائعة وبجمع التفاصيل خطوة بخطوة.</li>
+                  <li><strong>4 باقات جاهزة:</strong> متاجر (<code>retail</code>)، سياحة (<code>travel</code>)، فنيين (<code>field-techs</code>)، صالونات (<code>salons</code>).</li>
+                  <li><strong>WhatsApp Cloud API + Coexistence:</strong> رقمك بضل شغال بتطبيق التلفون، والبوت بسكت تلقائياً لما ترد إنت يدوياً.</li>
+                  <li><strong>الدفع الذاتي للاشتراك وإغلاق الأعياد التلقائي:</strong> <span class="pitch-pill-soon">قريباً (Coming soon)</span></li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">يوم فني مكيفات</span>
+                <h2>بدون ClickStore</h2>
+                <ul class="pitch-list">
+                  <li><strong>10:15</strong> ع السطح بتركب مكيف — 3 رسائل واتساب بتوصل ("قديش تنظيف؟"، "المكيف بنقّط").</li>
+                  <li><strong>13:30</strong> بترد ع الزباين — تنين منهم حجزوا مع فني تاني رد أسرع.</li>
+                  <li><strong>20:00</strong> بتدور بالمحادثات عشان تتذكر لمين بعتت سعر ولمين لسا.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">يوم فني مكيفات</span>
+                <h2>مع ClickStore</h2>
+                <ul class="pitch-list">
+                  <li><strong>10:15</strong> زبون بكتب بالعربي أو العبري — البوت برد خلال ثواني، بسأل عن العطل، البلد وبطلب صورة.</li>
+                  <li><strong>10:17</strong> الطلب بتسجل بلوحة الليدات والزبون بختار موعد فاضي للزيارة.</li>
+                  <li><strong>10:20</strong> لما تفوت ع المحادثة من تلفونك وترد يدوياً — البوت بوقف تلقائياً لمدة 60 دقيقة.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">وضع السبت</span>
+                <h2>سبت هادي بدون خسارة زباين</h2>
+                <ul class="pitch-list">
+                  <li>حساب تلقائي لدخول وخروج السبت حسب موقع المحل (<code>Asia/Jerusalem</code>).</li>
+                  <li>أي رسالة بتوصل بالسبت بتاخد رد لطيف إنكم بترجعوا بعد السبت.</li>
+                  <li>التذكيرات والرسائل المجدولة بتتأجل تلقائياً لبعد انتهاء السبت.</li>
+                  <li>الإغلاق التلقائي بالأعياد: <span class="pitch-pill-soon">قريباً (Coming soon)</span></li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">المواعيد وقائمة الانتظار</span>
+                <h2>جدول مرتب بتعبّى لحاله حتى عند الإلغاء</h2>
+                <ul class="pitch-list">
+                  <li>تعريف الخدمات (المدة + الفاصل)، الموظفين وساعات دوام كل موظف.</li>
+                  <li>منع الحجز المزدوج على مستوى قاعدة البيانات (<code>booking_no_overlap</code>).</li>
+                  <li>تذكير تلقائي قبل الموعد بـ 24 ساعة.</li>
+                  <li>لما زبون يلغي — النظام بعرض الموعد تلقائياً لأول شخص بقائمة الانتظار لمدة 30 دقيقة.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">الليدات والخصوصية</span>
+                <h2>نظام واضح للطلبات وحماية للبيانات</h2>
+                <ul class="pitch-list">
+                  <li><strong>6 مراحل واضحة:</strong> جديد → وصلت التفاصيل → انبعت عرض → محجوز → مكتمل (أو ما تسكّر).</li>
+                  <li><strong>تشفير كامل:</strong> الأرقام والأسماء مشفرة بـ <code>AES-256-GCM</code>.</li>
+                  <li><strong>إلغاء اشتراك فوري:</strong> رسالة "إلغاء" / "הסר" / "STOP" بتوقف التسويق مباشرة.</li>
+                </ul>
+              `,
+              `
+                <span class="pitch-kicker">الخطوة الجاية</span>
+                <h2>جرّب 14 يوم على رقم شغلك</h2>
+                <ul class="pitch-list">
+                  <li>فترة تجربة <strong>14 يوم</strong> — بدون بطاقة ائتمان مسبقاً.</li>
+                  <li>ربط سريع عبر Embedded Signup (بتحافظ على رقمك بتطبيق التلفون).</li>
+                  <li>السعر الشهري المناسب بتحدد بمكالمة العرض التجريبي حسب شغلك.</li>
+                </ul>
+                <div style="margin-top:1.5rem;">
+                  <a class="store-btn store-btn-live" href="mailto:hello@safirlabs.com?subject=ClickStore%20Demo%20(AR)">احجز عرضاً تجريبياً · hello@safirlabs.com</a>
+                </div>
+              `,
+            ],
+          },
+        };
+
+        const slides = Array.from(document.querySelectorAll(".pitch-slide"));
+        const prevBtn = document.getElementById("prev-btn");
+        const nextBtn = document.getElementById("next-btn");
+        const counter = document.getElementById("slide-counter");
+        const stage = document.getElementById("pitch-stage");
+        const langBtns = Array.from(document.querySelectorAll(".lang-btn[data-lang]"));
+
+        let lang = "he";
+        let index = 0;
+        let touchStartX = 0;
+
+        function renderSlide() {
+          slides.forEach((el, i) => {
+            el.hidden = i !== index;
+          });
+          prevBtn.disabled = index === 0;
+          nextBtn.disabled = index === slides.length - 1;
+          counter.textContent = `${index + 1} / ${slides.length}`;
+        }
+
+        function go(delta) {
+          const next = Math.max(0, Math.min(slides.length - 1, index + delta));
+          if (next !== index) {
+            index = next;
+            renderSlide();
+          }
+        }
+
+        function applyLang(nextLang) {
+          lang = DECK[nextLang] ? nextLang : "he";
+          const dict = DECK[lang];
+          document.documentElement.lang = lang;
+          document.documentElement.dir = "rtl";
+          document.title = dict.title;
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const k = el.getAttribute("data-i18n");
+            if (dict[k]) el.textContent = dict[k];
+          });
+          prevBtn.textContent = dict.prev;
+          nextBtn.textContent = dict.next;
+          slides.forEach((el, i) => {
+            el.innerHTML = dict.slides[i] || "";
+          });
+          langBtns.forEach((b) => {
+            b.setAttribute("aria-pressed", b.getAttribute("data-lang") === lang ? "true" : "false");
+          });
+          renderSlide();
+        }
+
+        prevBtn.addEventListener("click", () => go(-1));
+        nextBtn.addEventListener("click", () => go(1));
+        langBtns.forEach((b) => b.addEventListener("click", () => applyLang(b.getAttribute("data-lang"))));
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowLeft" || e.key === "PageDown" || e.key === " ") {
+            if (e.key === " " && document.activeElement && document.activeElement.tagName === "A") return;
+            e.preventDefault();
+            go(1);
+          } else if (e.key === "ArrowRight" || e.key === "PageUp") {
+            e.preventDefault();
+            go(-1);
+          } else if (e.key === "Home") {
+            e.preventDefault();
+            index = 0;
+            renderSlide();
+          } else if (e.key === "End") {
+            e.preventDefault();
+            index = slides.length - 1;
+            renderSlide();
+          }
+        });
+
+        stage.addEventListener(
+          "touchstart",
+          (e) => {
+            if (e.touches.length === 1) touchStartX = e.touches[0].clientX;
+          },
+          { passive: true }
+        );
+
+        stage.addEventListener(
+          "touchend",
+          (e) => {
+            if (e.changedTouches.length !== 1) return;
+            const dx = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(dx) < 40) return;
+            // In RTL: swipe right -> next slide, swipe left -> prev slide
+            go(dx > 0 ? 1 : -1);
+          },
+          { passive: true }
+        );
+
+        const initial = new URLSearchParams(window.location.search).get("lang");
+        applyLang(initial && DECK[initial] ? initial : "he");
+      })();
+    </script>
+  </body>
+</html>
