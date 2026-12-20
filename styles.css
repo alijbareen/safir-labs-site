@@ -191,6 +191,7 @@ button.featured-info {
   border: 0;
   padding: 0;
   font: inherit;
+  color: inherit;
   text-align: start;
   cursor: pointer;
 }
@@ -246,6 +247,7 @@ button.featured-info {
 
 .store-btn-live:hover {
   background: #2a2a2a;
+  color: #ffffff;
 }
 
 .store-btn-soon {
@@ -302,6 +304,7 @@ a.store-btn-soon:hover {
   border: 0;
   padding: 0;
   font: inherit;
+  color: var(--ink);
   cursor: pointer;
   display: flex;
   flex-direction: column;
@@ -510,14 +513,14 @@ a.store-btn-soon:hover {
   padding-inline-start: 1.25rem;
 }
 
-.doc a {
+.doc a:not(.store-btn) {
   color: var(--ink);
   text-decoration: underline;
   text-decoration-color: rgba(17, 17, 17, 0.3);
   text-underline-offset: 3px;
 }
 
-.doc a:hover {
+.doc a:not(.store-btn):hover {
   text-decoration-color: var(--ink);
 }
 
