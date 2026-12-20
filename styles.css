@@ -185,6 +185,16 @@ main {
   min-inline-size: 0;
 }
 
+button.featured-info {
+  appearance: none;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
 .featured-icon {
   inline-size: 4.5rem;
   block-size: 4.5rem;
@@ -243,6 +253,15 @@ main {
   color: var(--muted);
   border: 1px solid var(--line-strong);
   cursor: default;
+}
+
+a.store-btn-soon {
+  cursor: pointer;
+}
+
+a.store-btn-soon:hover {
+  border-color: var(--ink);
+  color: var(--ink);
 }
 
 /* App & Game Icon Shelves */
@@ -324,6 +343,8 @@ main {
 /* Native App Detail Dialog */
 .app-dialog {
   inline-size: min(100% - 2rem, 460px);
+  max-block-size: calc(100dvb - 2rem);
+  overflow-y: auto;
   padding: 0;
   border: 1px solid var(--line);
   border-radius: 22px;
@@ -617,7 +638,7 @@ main {
 
 .doc .toc ol {
   margin: 0;
-  padding-left: 1.25rem;
+  padding-inline-start: 1.25rem;
   columns: 2 220px;
   column-gap: 2rem;
 }
@@ -655,7 +676,7 @@ main {
 
 .doc th,
 .doc td {
-  text-align: left;
+  text-align: start;
   vertical-align: top;
   padding: 0.7rem 0.85rem;
   border-bottom: 1px solid var(--line);

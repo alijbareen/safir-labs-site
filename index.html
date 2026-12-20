@@ -95,7 +95,7 @@
       <section class="featured" aria-label="Featured app">
         <div class="container">
           <div class="featured-card">
-            <button class="featured-info" type="button" data-app="kikodraw" style="appearance:none;background:none;border:0;padding:0;font:inherit;text-align:start;cursor:pointer;">
+            <button class="featured-info" type="button" data-app="kikodraw">
               <img
                 class="featured-icon"
                 src="./assets/icons/kikodraw.png"
@@ -120,7 +120,7 @@
                 </svg>
                 <span>App Store</span>
               </a>
-              <a class="store-btn store-btn-soon" style="cursor:pointer;" href="./kikodraw/">
+              <a class="store-btn store-btn-soon" href="./kikodraw/">
                 <span>Details</span>
               </a>
             </div>
@@ -158,8 +158,12 @@
       <section class="shelf" aria-label="Full pipeline">
         <div class="container">
           <details class="more-drawer">
-            <summary>More in development (15)</summary>
+            <summary>More in development (16)</summary>
             <div class="icon-grid">
+              <button class="app-tile" type="button" data-app="apex-parking">
+                <img src="./assets/icons/apex-parking.png" alt="Apex Parking" width="76" height="76" loading="lazy" />
+                <span class="app-tile-name">Apex Parking</span>
+              </button>
               <button class="app-tile" type="button" data-app="impostor">
                 <img src="./assets/icons/impostor.png" alt="Impostor" width="76" height="76" loading="lazy" />
                 <span class="app-tile-name">Impostor</span>
@@ -169,8 +173,8 @@
                 <span class="app-tile-name">Card Hub</span>
               </button>
               <button class="app-tile" type="button" data-app="party-game">
-                <img src="./assets/icons/party-game.png" alt="Party Game" width="76" height="76" loading="lazy" />
-                <span class="app-tile-name">Party Game</span>
+                <img src="./assets/icons/party-game.png" alt="Act &amp; Clue" width="76" height="76" loading="lazy" />
+                <span class="app-tile-name">Act &amp; Clue</span>
               </button>
               <button class="app-tile" type="button" data-app="word-game">
                 <img src="./assets/icons/word-game.png" alt="Word Game" width="76" height="76" loading="lazy" />
@@ -193,16 +197,16 @@
                 <span class="app-tile-name">Skipper Exam</span>
               </button>
               <button class="app-tile" type="button" data-app="citizenship-us">
-                <img src="./assets/icons/citizenship-us.png" alt="Citizenship US" width="76" height="76" loading="lazy" />
-                <span class="app-tile-name">Citizenship US</span>
+                <img src="./assets/icons/citizenship-us.png" alt="CivicsPass" width="76" height="76" loading="lazy" />
+                <span class="app-tile-name">CivicsPass</span>
               </button>
               <button class="app-tile" type="button" data-app="car-check">
-                <img src="./assets/icons/car-check.png" alt="Car Check" width="76" height="76" loading="lazy" />
-                <span class="app-tile-name">Car Check</span>
+                <img src="./assets/icons/car-check.png" alt="PlateCheck" width="76" height="76" loading="lazy" />
+                <span class="app-tile-name">PlateCheck</span>
               </button>
               <button class="app-tile" type="button" data-app="shift-tracker">
-                <img src="./assets/icons/shift-tracker.png" alt="Shift Tracker" width="76" height="76" loading="lazy" />
-                <span class="app-tile-name">Shift Tracker</span>
+                <img src="./assets/icons/shift-tracker.png" alt="Safir Shift" width="76" height="76" loading="lazy" />
+                <span class="app-tile-name">Safir Shift</span>
               </button>
               <button class="app-tile" type="button" data-app="calorie-counter">
                 <img src="./assets/icons/calorie-counter.png" alt="Calorie Counter" width="76" height="76" loading="lazy" />
@@ -339,10 +343,10 @@
           category: "Game · Puzzles",
           status: "Coming soon",
           langs: "AR · HE · EN",
-          desc: "Riddles, wordplay, and brainteasers designed for gatherings, road trips, and daily play.",
+          desc: "Riddles, wordplay, and Family Circle social rounds designed for gatherings, road trips, and daily play.",
           features: [
             "Themed riddle packs with progressive difficulty",
-            "Built for groups and quick solo sessions",
+            "Family Circle party rounds and solo sessions",
             "Localized across Arabic, Hebrew, and English"
           ]
         },
@@ -352,7 +356,7 @@
           category: "Game · Party",
           status: "Coming soon",
           langs: "AR · HE · EN",
-          desc: "Social deduction party game: pass one phone around, give subtle clues, and spot the player who doesn't know the secret word.",
+          desc: "Spy Dossier social deduction game: pass one phone around, give subtle clues, and spot the player who doesn't know the secret word.",
           features: [
             "One-phone setup for 3+ players",
             "Localized topic decks for instant rounds",
@@ -365,12 +369,25 @@
           category: "Game · Words",
           status: "Coming soon",
           langs: "AR · HE · EN",
-          desc: "Head-to-head word battles that reward speed, vocabulary, and sharp thinking.",
+          desc: "Daily 4×4 word grouping puzzles and head-to-head word ladders that reward speed, vocabulary, and sharp thinking.",
           page: "./wordduel/",
           features: [
-            "Fast competitive rounds",
-            "Balanced word lists across languages",
-            "Works great for quick sessions anywhere"
+            "5,500+ English & 670+ Arabic ladder words",
+            "Tap-a-tile letter chips and 2-stage smart hints",
+            "Daily 4×4 grouping puzzles & competitive duels"
+          ]
+        },
+        "apex-parking": {
+          name: "Apex Parking",
+          icon: "./assets/icons/apex-parking.png",
+          category: "Game · Driving",
+          status: "Coming soon",
+          langs: "EN · AR · HE",
+          desc: "Top-down 2D mobile parking simulator with 35+ levels across 7 chapters, reverse-parking challenges, and ghost replays.",
+          features: [
+            "9 unlockable vehicles, horns & custom paint",
+            "Time Attack medals, daily challenges & S+ grades",
+            "100% free v1.0 with zero ads or purchases"
           ]
         },
         "card-hub": {
@@ -387,16 +404,16 @@
           ]
         },
         "party-game": {
-          name: "Party Game",
+          name: "Act & Clue",
           icon: "./assets/icons/party-game.png",
           category: "Game · Party",
           status: "Coming soon",
           langs: "AR · HE · EN",
-          desc: "Pass-the-phone team and topic games crafted for living rooms, nights out, and road trips.",
+          desc: "Pass-the-phone charades and clue-giving team party game crafted for living rooms, nights out, and road trips.",
           features: [
             "Fast round timers and team scoreboards",
-            "Multiple themed topic packs",
-            "Full RTL and LTR support"
+            "Curated themed word & clue decks",
+            "Full Arabic, Hebrew, and English support"
           ]
         },
         "word-game": {
@@ -465,42 +482,42 @@
           ]
         },
         "citizenship-us": {
-          name: "Citizenship US",
+          name: "CivicsPass",
           icon: "./assets/icons/citizenship-us.png",
           category: "App · Exam Prep",
           status: "Coming soon",
-          langs: "EN · AR",
-          desc: "Civics study drills and practice tests to help prepare for the U.S. naturalization interview.",
+          langs: "EN · AR · HE",
+          desc: "Complete U.S. naturalization study companion with 2025/2008 civics prep, N-400 coaching, and officer interview simulation.",
           features: [
-            "Organized civics question bank",
-            "Practice tests and spaced review",
-            "Track readiness before exam day"
+            "2025 & 2008 civics cutoffs, 65/20 mode & state/ZIP reps",
+            "Reading & Writing trainers + 80-term N-400 coach",
+            "4-part Officer Interview Simulator & Audio Study Mode"
           ]
         },
         "car-check": {
-          name: "Car Check",
+          name: "PlateCheck",
           icon: "./assets/icons/car-check.png",
           category: "App · Utility",
           status: "Coming soon",
-          langs: "AR · HE · EN",
-          desc: "Look up vehicle details and history quickly by license plate number.",
+          langs: "HE · AR · EN",
+          desc: "Israeli vehicle lookup (בדיקת רכב) with instant plate specs, fraud scanner, deal calculator, and buyer tools.",
           features: [
-            "Instant plate lookup flow",
-            "Clear, scannable vehicle summary",
-            "Lightweight and fast"
+            "Instant plate lookup, specs, licensing fee & DOT decoder",
+            "Deal Calculator, lien helper & fraud scanner",
+            "Walkaround checklist, bilingual contract & My Garage"
           ]
         },
         "shift-tracker": {
-          name: "Shift Tracker",
+          name: "Safir Shift",
           icon: "./assets/icons/shift-tracker.png",
           category: "App · Utility",
           status: "Coming soon",
           langs: "AR · HE · EN",
-          desc: "Log work shifts, track overtime, and estimate monthly pay without spreadsheets.",
+          desc: "Log work shifts, track overtime and tips, and estimate monthly pay with Israel & US labor rules.",
           features: [
-            "Fast clock-in and manual shift entry",
-            "Automatic overtime calculation",
-            "Clean monthly earnings summary"
+            "Automatic overtime, Shabbat/holiday & youth guard rules",
+            "Tip Vault, paycheck comparison & home-screen widget",
+            "Arabic/Hebrew PDF export & encrypted backup"
           ]
         },
         "calorie-counter": {
@@ -577,12 +594,14 @@
           dlgIcon.src = item.icon;
           dlgIcon.alt = item.name;
           dlgTitle.textContent = item.name;
-          dlgMeta.innerHTML =
-            '<span class="' + (item.live ? "is-live" : "") + '">' + item.status + "</span>" +
-            " &middot; " + item.category + " &middot; " + item.langs;
+          dlgMeta.replaceChildren();
+          const statusSpan = document.createElement("span");
+          if (item.live) statusSpan.className = "is-live";
+          statusSpan.textContent = item.status;
+          dlgMeta.append(statusSpan, " \u00b7 " + item.category + " \u00b7 " + item.langs);
           dlgDesc.textContent = item.desc;
 
-          dlgFeatures.innerHTML = "";
+          dlgFeatures.replaceChildren();
           item.features.forEach((feat) => {
             const li = document.createElement("li");
             li.textContent = feat;
@@ -594,7 +613,7 @@
               '<span class="store-btn store-btn-soon">' + PLAY_SVG + '<span>Soon</span></span>'
             : '<span class="store-btn store-btn-soon">' + APPLE_SVG + '<span>iOS &middot; Soon</span></span>' +
               '<span class="store-btn store-btn-soon">' + PLAY_SVG + '<span>Android &middot; Soon</span></span>') +
-            (item.page ? '<a class="store-btn store-btn-soon" style="cursor:pointer;" href="' + item.page + '"><span>Page &rarr;</span></a>' : '');
+            (item.page ? '<a class="store-btn store-btn-soon" href="' + item.page + '"><span>Page &rarr;</span></a>' : '');
 
           dialog.showModal();
         });

@@ -16,7 +16,14 @@
 - AI-powered tools and workflows
 
 ## Products
-- **KikoDraw: Kids Coloring Book** (iOS, Live): Kid-friendly coloring book app for iPhone and iPad. App Store: https://apps.apple.com/app/id6845697363
+- **KikoDraw: Kids Coloring Book** (iOS, Live): Offline, ad-free coloring & drawing studio for toddlers and kids on iPhone and iPad. App Store: https://apps.apple.com/app/id6845697363 | Page: https://safirlabs.com/kikodraw/
+- **RivaGoal** (Coming soon): 1v1 & party football trivia with live rooms and Blitz/Buzzer rounds.
+- **Cinevar** (Coming soon): Movie & TV trivia party game. Page: https://safirlabs.com/cinevar/
+- **Fawazer** (Coming soon): Riddles, wordplay & Family Circle rounds (AR/HE/EN).
+- **Word Duel** (Coming soon): Daily 4x4 word grouping puzzles & word ladders (5,500+ EN / 670+ AR words). Page: https://safirlabs.com/wordduel/
+- **Apex Parking** (Coming soon): Top-down 2D mobile parking simulator with 35+ levels, 9 vehicles, and zero ads in v1.0.
+- **Impostor, Card Hub, Act & Clue, Word Game** (Coming soon): Social deduction, classic card tables, charades, and daily Arabic word puzzles.
+- **PlateCheck, Safir Shift, CivicsPass, Theory Test Israel, Psychometric Arabic, Driving Theory Abroad, Skipper Exam, Calorie Counter, Baby Sleep, Azkar, Spin Wheel** (Coming soon): Utility, lifestyle, health, and exam-prep apps.
 
 ## Social & Profiles
 - GitHub: https://github.com/safirlabs
