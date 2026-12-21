@@ -3,62 +3,77 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ClickStore — מרכז עזרה | Safir Labs</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>ClickStore: מרכז עזרה | Safir Labs</title>
     <meta
       name="description"
-      content="מרכז העזרה של ClickStore: חיבור וואטסאפ, מצב בדיקה, שלבי לידים, תורים ורשימת המתנה, מצב שבת, ופרטיות הלקוחות."
+      content="מדריכים קצרים ל-ClickStore: חיבור וואטסאפ, מה הבוט עונה, לוח הלידים, תורים ורשימת המתנה, מצב שבת ופרטיות הלקוחות."
     />
     <meta name="theme-color" content="#FAF9F7" />
     <link rel="canonical" href="https://safirlabs.com/clickstore/help/" />
+    <link rel="alternate" hreflang="he" href="https://safirlabs.com/clickstore/help/" />
+    <link rel="alternate" hreflang="ar" href="https://safirlabs.com/clickstore/help/?lang=ar" />
+    <link rel="alternate" hreflang="en" href="https://safirlabs.com/clickstore/help/?lang=en" />
+    <link rel="alternate" hreflang="x-default" href="https://safirlabs.com/clickstore/help/" />
     <link rel="icon" type="image/svg+xml" href="../../assets/safir-mark.svg" />
     <link rel="stylesheet" href="../../styles.css" />
     <link rel="stylesheet" href="../clickstore.css" />
     <link rel="stylesheet" href="./help.css" />
+    <link rel="modulepreload" href="../cs-lang.js" />
+    <script type="module" src="./help.js"></script>
   </head>
   <body>
+    <a class="skip-link" href="#main" data-i18n="skip">דילוג לתוכן</a>
+
     <header class="site-header">
       <div class="container nav">
-        <a class="brand" href="../../index.html">
+        <a class="brand" href="../../">
           <img class="brand-mark" src="../../assets/safir-mark.svg" alt="" width="26" height="26" />
           <span>Safir Labs</span>
         </a>
-
         <div class="nav-right">
-          <a class="help-nav-link" href="../" data-i18n="backToCs">חזרה ל-ClickStore</a>
-          <div class="lang-switch" role="group" aria-label="בחירת שפה">
-            <button class="lang-btn" type="button" data-lang="he" aria-pressed="true">עברית</button>
-            <button class="lang-btn" type="button" data-lang="ar" aria-pressed="false">العربية</button>
-            <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">English</button>
+          <a class="cs-nav-link" href="../" data-keep-lang data-i18n="backToCs">ClickStore</a>
+          <div class="lang-switch" role="group" aria-label="שפה / اللغة / Language">
+            <button class="lang-btn" type="button" data-lang="he" lang="he" aria-pressed="true" aria-label="עברית">
+              <span class="lang-full">עברית</span><span class="lang-short" aria-hidden="true">עב</span>
+            </button>
+            <button class="lang-btn" type="button" data-lang="ar" lang="ar" aria-pressed="false" aria-label="العربية">
+              <span class="lang-full">العربية</span><span class="lang-short" aria-hidden="true">عر</span>
+            </button>
+            <button class="lang-btn" type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English">
+              <span class="lang-full">English</span><span class="lang-short" aria-hidden="true">EN</span>
+            </button>
           </div>
         </div>
       </div>
     </header>
 
-    <main>
+    <main id="main" tabindex="-1">
       <section class="help-hero">
         <div class="container">
-          <div class="help-breadcrumb">
-            <a href="../" data-i18n="crumbCs">ClickStore</a>
+          <nav class="help-breadcrumb" aria-label="Breadcrumb">
+            <a href="../" data-keep-lang>ClickStore</a>
             <span aria-hidden="true">/</span>
-            <span data-i18n="crumbHelp">מרכז עזרה</span>
-          </div>
+            <span aria-current="page" data-i18n="crumbHelp">מרכז עזרה</span>
+          </nav>
           <h1 data-i18n="pageTitle">מרכז העזרה של ClickStore</h1>
-          <p data-i18n="pageSub">
-            מדריכים קצרים ומעשיים לפי מה שקיים היום במערכת — חיבור וואטסאפ, לידים, תורים, מצב שבת ושמירה על פרטיות הלקוחות.
-          </p>
+          <p data-i18n="pageSub">מדריכים קצרים על מה שקיים היום במערכת, ומה עוד בדרך.</p>
 
-          <div class="help-search-wrap">
-            <svg class="help-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="11" cy="11" r="8" />
-              <path d="m21 21-4.3-4.3" />
-            </svg>
+          <div class="help-search-wrap" role="search">
+            <label class="visually-hidden" for="help-search" data-i18n="searchLabel">חיפוש במרכז העזרה</label>
+            <svg class="help-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg>
             <input
               id="help-search"
               class="help-search-input"
               type="search"
               autocomplete="off"
-              aria-label="חיפוש במרכז העזרה"
-              placeholder="חיפוש במדריכים (למשל: שבת, רשימת המתנה, הסר)..."
+              enterkeyhint="search"
+              placeholder="למשל: שבת, רשימת המתנה, הסר"
+              data-i18n-attr="placeholder:searchPlaceholder"
             />
           </div>
           <p id="help-search-count" class="help-search-count" aria-live="polite"></p>
@@ -66,420 +81,378 @@
       </section>
 
       <div class="container">
-        <nav class="help-toc" aria-label="נושאים">
-          <a href="#getting-started" data-i18n="toc1">התחלת עבודה</a>
-          <a href="#whatsapp" data-i18n="toc2">וואטסאפ</a>
-          <a href="#leads" data-i18n="toc3">לידים</a>
-          <a href="#bookings" data-i18n="toc4">תורים והזמנות</a>
-          <a href="#shabbat" data-i18n="toc5">מצב שבת וחגים</a>
-          <a href="#customer-data" data-i18n="toc6">נתוני לקוחות</a>
-          <a href="#troubleshooting" data-i18n="toc7">תקלות ויצירת קשר</a>
-        </nav>
+        <!-- ───────────────────────── עברית ───────────────────────── -->
+        <div data-lang-block="he">
+          <nav class="help-toc" aria-label="נושאים">
+            <a href="#he-start">התחלת עבודה</a>
+            <a href="#he-whatsapp">חיבור וואטסאפ</a>
+            <a href="#he-bot">מה הבוט עונה</a>
+            <a href="#he-leads">לוח הלידים</a>
+            <a href="#he-bookings">תורים ורשימת המתנה</a>
+            <a href="#he-shabbat">מצב שבת</a>
+            <a href="#he-privacy">פרטיות הלקוחות</a>
+            <a href="#he-help">תקלות ויצירת קשר</a>
+          </nav>
+          <div class="help-articles">
+            <article class="help-article" id="he-start">
+              <h2>התחלת עבודה</h2>
+              <h3>פתיחת חשבון</h3>
+              <p>בעל העסק פותח חשבון עם מספר טלפון וסיסמה, ונכנס ללוח הניהול של העסק. ההתחברות נשארת פעילה עד 12 שעות, ושינוי סיסמה מנתק את כל החיבורים הפתוחים.</p>
+              <h3>14 ימי ניסיון</h3>
+              <p>כל עסק חדש מקבל 14 ימי ניסיון עם כל היכולות, בלי כרטיס אשראי. תשלום על המנוי עדיין לא פתוח באתר, ולכן להמשך אחרי הניסיון פונים אלינו.</p>
+              <h3>בחירת חבילה לפי תחום</h3>
+              <p>יש היום ארבע חבילות מוכנות: חנויות ובוטיקים, סוכנויות נסיעות, טכנאים ושירותי שטח, ומספרות וסלוני יופי. כל חבילה כוללת שאלות, תשובות נפוצות, הודעות ותזכורות בעברית, בערבית ובאנגלית. את החבילה בוחרים יחד בזמן ההקמה.</p>
+            </article>
 
-        <div id="help-articles" class="help-articles">
-          <article class="help-article" id="getting-started" data-article="getting-started"></article>
-          <article class="help-article" id="whatsapp" data-article="whatsapp"></article>
-          <article class="help-article" id="leads" data-article="leads"></article>
-          <article class="help-article" id="bookings" data-article="bookings"></article>
-          <article class="help-article" id="shabbat" data-article="shabbat"></article>
-          <article class="help-article" id="customer-data" data-article="customer-data"></article>
-          <article class="help-article" id="troubleshooting" data-article="troubleshooting"></article>
+            <article class="help-article" id="he-whatsapp">
+              <h2>חיבור וואטסאפ</h2>
+              <h3>החיבור הרשמי</h3>
+              <p>ClickStore מתחבר דרך WhatsApp Business Platform הרשמית של Meta, בתהליך חיבור מתוך הדפדפן. המספר הקיים נשאר שלכם וממשיך לעבוד באפליקציית WhatsApp Business בטלפון, במקביל לבוט. אפשר גם לחבר דרך ספק וואטסאפ רשמי (360dialog).</p>
+              <h3>לפני האישור של Meta</h3>
+              <p>חיבור מספר אמיתי ייפתח רק אחרי ש-Meta או הספק יאשרו את ClickStore. עד אז תקופת הניסיון רצה במצב בדיקה: הבוט עונה, אבל ההודעות נשמרות ביומן ולא נשלחות ללקוחות אמיתיים. אפשר גם לנסות את הבוט בסימולטור שבלוח הניהול, או על מספר הדגמה.</p>
+              <h3>כדי שהחיבור יישאר פעיל</h3>
+              <ul>
+                <li>Meta עלולה לנתק מספר אם לא פותחים את אפליקציית WhatsApp Business בטלפון כשבועיים. ClickStore שולח תזכורת אחרי 13 יום בלי פעילות.</li>
+                <li>סנכרון של אנשי קשר והיסטוריית שיחות אפשרי פעם אחת בלבד, ב-24 השעות הראשונות אחרי החיבור.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="he-bot">
+              <h2>מה הבוט עונה ומתי הוא שותק</h2>
+              <h3>מה הוא עושה</h3>
+              <ul>
+                <li>מזהה לפי ההודעה אם הלקוח כותב בעברית, בערבית או באנגלית, וממשיך באותה שפה.</li>
+                <li>עונה על שאלות נפוצות מתוך המידע של העסק, ושואל את שאלות הפנייה אחת אחת (למשל סוג השירות, עיר ושם).</li>
+                <li>שולח קישור לעמוד של העסק, שבו הלקוח בוחר מועד או מוצר.</li>
+                <li>בחבילת החנויות אפשר לחבר עוזר AI שעונה על שאלות פתוחות.</li>
+              </ul>
+              <h3>מתי הוא שותק</h3>
+              <ul>
+                <li>כשאתם עונים ללקוח בעצמכם מהטלפון, הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל. אפשר לשנות את משך הזמן.</li>
+                <li>כשהבוט סיים לאסוף את הפרטים ואין לו תשובה, הוא משאיר את השיחה לכם.</li>
+                <li>בשבת הוא שולח ללקוח תשובה אחת בלבד, ואז מחכה למוצאי שבת.</li>
+              </ul>
+              <p>כפתור להשהיה ולחידוש של הבוט מתוך לוח הניהול יתווסף בקרוב. עד אז אפשר פשוט לענות מהטלפון, או לכתוב לנו.</p>
+            </article>
+
+            <article class="help-article" id="he-leads">
+              <h2>לוח הלידים</h2>
+              <p>כל פנייה חדשה נפתחת כליד בלוח הניהול, בתצוגת עמודות או רשימה. כל ליד עובר בין השלבים האלה, וכל מעבר נשמר בהיסטוריה:</p>
+              <ul>
+                <li><strong>חדשה:</strong> הלקוח כתב בפעם הראשונה.</li>
+                <li><strong>פרטים התקבלו:</strong> הבוט סיים לאסוף את פרטי הפנייה, או שסימנתם זאת בעצמכם.</li>
+                <li><strong>הצעה נשלחה:</strong> שלחתם הצעת מחיר (בחבילות עם הצעות מחיר).</li>
+                <li><strong>נקבע:</strong> נקבע תור או אושרה הזמנה.</li>
+                <li><strong>הושלם:</strong> העבודה הסתיימה.</li>
+                <li><strong>לא נסגר:</strong> הפנייה לא הבשילה. אפשר לפתוח אותה מחדש.</li>
+              </ul>
+              <p>בחבילות של טכנאים ושל סוכנויות נסיעות, לקוח שקיבל הצעה ולא חזר מקבל תזכורת עדינה אחרי 48 שעות. התראה לבעל העסק על ליד חם תתווסף בקרוב.</p>
+            </article>
+
+            <article class="help-article" id="he-bookings">
+              <h2>תורים ורשימת המתנה</h2>
+              <p>תורים זמינים בחבילות של מספרות ושל טכנאים ושירותי שטח.</p>
+              <ul>
+                <li><strong>שירותים וצוות:</strong> לכל שירות יש משך וזמן התארגנות, ולכל איש צוות שעות עבודה משלו. בשלב זה אנחנו מגדירים אותם איתכם, ומסך עריכה בלוח הניהול יתווסף בקרוב.</li>
+                <li><strong>בלי כפל תורים:</strong> המערכת לא מאפשרת שני תורים חופפים לאותו איש צוות, גם כששני לקוחות מזמינים באותו רגע.</li>
+                <li><strong>מועדים פנויים:</strong> כברירת מחדל כל 15 דקות, לפחות שעה מראש ועד 60 יום קדימה.</li>
+                <li><strong>אישור ותזכורת:</strong> הלקוח מקבל אישור בוואטסאפ עם קישור לשינוי או ביטול, ותזכורת 24 שעות לפני התור.</li>
+                <li><strong>רשימת המתנה:</strong> אם אין מועד מתאים, הלקוח מצטרף לרשימת המתנה. כשתור מתבטל, הוא מוצע לבא בתור, שיש לו 30 דקות לתפוס אותו.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="he-shabbat">
+              <h2>מצב שבת</h2>
+              <p>כשמצב שבת פעיל, ClickStore מחשב לפי מיקום העסק מתי נכנסת השבת ומתי היא יוצאת. כברירת מחדל בישראל, כניסת השבת היא 20 דקות לפני השקיעה, ואפשר לשנות (למשל 40 דקות בירושלים). את צאת השבת אפשר לחשב לפי צאת הכוכבים או לפי מספר דקות קבוע אחרי השקיעה.</p>
+              <ul>
+                <li>לקוח שכותב בשבת מקבל תשובה מנומסת אחת שהעסק סגור, והפנייה נשמרת למוצאי שבת. בחבילות עם תורים התשובה כוללת קישור לקביעת תור.</li>
+                <li>תזכורות והודעות מתוזמנות מחכות למוצאי שבת.</li>
+                <li>אפשר להגדיר גם שעות סגירה קבועות בשבוע, למשל ערב או יום חופש.</li>
+              </ul>
+              <p>חגים ומועדים, וגם ימי סגירה מיוחדים כמו חופשה, יתווספו בקרוב.</p>
+            </article>
+
+            <article class="help-article" id="he-privacy">
+              <h2>פרטיות הלקוחות</h2>
+              <ul>
+                <li><strong>הצפנה:</strong> מספרי טלפון ושמות של לקוחות נשמרים מוצפנים.</li>
+                <li><strong>הפרדה בין עסקים:</strong> כל עסק רואה רק את הלקוחות שלו.</li>
+                <li><strong>שיווק רק בהסכמה:</strong> הודעות שיווקיות נשלחות רק ללקוח שהסכים לקבל אותן. אישורים ותזכורות לתורים נשלחים בכל מקרה.</li>
+                <li>
+                  <strong>הסרה:</strong> לקוח שכותב הודעה שכולה אחת מהמילים האלה מוסר מיד מהודעות שיווקיות ומקבל אישור:
+                  <span class="help-words">הסר, הסרה, הסירו, תסירו אותי, הפסק, הפסיקו</span>
+                  <span class="help-words" lang="ar" dir="rtl">إلغاء, الغاء, إلغاء الاشتراك, الغاء الاشتراك, توقف, أوقف</span>
+                  <span class="help-words" lang="en" dir="ltr">STOP, unsubscribe, remove me</span>
+                </li>
+                <li><strong>ייצוא ומחיקה:</strong> אפשר לבקש מאיתנו ייצוא או מחיקה של המידע של לקוח. כפתורים לכך בלוח הניהול יתווספו בקרוב.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="he-help">
+              <h2>תקלות נפוצות ויצירת קשר</h2>
+              <ul>
+                <li><strong>הבוט עונה אבל הלקוחות לא מקבלים כלום:</strong> כנראה שהעסק עדיין במצב בדיקה, עד אישור Meta. אפשר לראות את ההודעות בלוח הניהול.</li>
+                <li><strong>הבוט הפסיק לענות ללקוח מסוים:</strong> אם עניתם לו מהטלפון, הבוט שותק בשיחה הזאת עד 4 שעות. ייתכן גם שהלקוח ביקש הסרה.</li>
+                <li><strong>המספר התנתק:</strong> פתחו את אפליקציית WhatsApp Business בטלפון, וכתבו לנו אם החיבור לא חוזר.</li>
+              </ul>
+              <p>צריכים עזרה? כתבו לנו ל-<a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</p>
+            </article>
+          </div>
         </div>
 
-        <div id="help-empty" class="help-empty" hidden></div>
+        <!-- ───────────────────────── العربية ───────────────────────── -->
+        <div data-lang-block="ar" hidden>
+          <nav class="help-toc" aria-label="المواضيع">
+            <a href="#ar-start">البداية</a>
+            <a href="#ar-whatsapp">ربط واتساب</a>
+            <a href="#ar-bot">بماذا يرد البوت</a>
+            <a href="#ar-leads">لوحة الزبائن</a>
+            <a href="#ar-bookings">المواعيد وقائمة الانتظار</a>
+            <a href="#ar-shabbat">وضع السبت</a>
+            <a href="#ar-privacy">خصوصية الزبائن</a>
+            <a href="#ar-help">مشاكل وتواصل</a>
+          </nav>
+          <div class="help-articles">
+            <article class="help-article" id="ar-start">
+              <h2>البداية</h2>
+              <h3>فتح حساب</h3>
+              <p>صاحب المصلحة يفتح حساباً برقم هاتف وكلمة سر، ويدخل إلى لوحة الإدارة الخاصة بمصلحته. يبقى الدخول فعّالاً حتى 12 ساعة، وتغيير كلمة السر يُخرج كل الأجهزة المتصلة.</p>
+              <h3>14 يوماً تجربة</h3>
+              <p>كل مصلحة جديدة تحصل على 14 يوماً تجربة مع كل الميزات، بدون بطاقة ائتمان. الدفع للاشتراك غير متاح في الموقع بعد، لذلك للاستمرار بعد التجربة تواصل معنا.</p>
+              <h3>اختيار باقة حسب المجال</h3>
+              <p>توجد اليوم أربع باقات جاهزة: محلات وبوتيكات، مكاتب سفر وسياحة، فنيّون وخدمات ميدانية، وصالونات وحلاقة. كل باقة فيها أسئلة وأجوبة شائعة ورسائل وتذكيرات بالعربية والعبرية والإنجليزية. نختار الباقة معاً عند التجهيز.</p>
+            </article>
+
+            <article class="help-article" id="ar-whatsapp">
+              <h2>ربط واتساب</h2>
+              <h3>الربط الرسمي</h3>
+              <p>يرتبط ClickStore عبر منصة WhatsApp Business الرسمية من Meta، بخطوات ربط من المتصفح. رقمك الحالي يبقى لك ويستمر بالعمل في تطبيق WhatsApp Business على هاتفك إلى جانب البوت. ويمكن الربط أيضاً عبر مزوّد واتساب رسمي (360dialog).</p>
+              <h3>قبل موافقة Meta</h3>
+              <p>ربط رقم حقيقي يُفتح فقط بعد موافقة Meta أو المزوّد على ClickStore. حتى ذلك الحين تعمل فترة التجربة في وضع الاختبار: البوت يرد، لكن الرسائل تُحفظ في السجل ولا تصل إلى زبائن حقيقيين. يمكنك أيضاً تجربة البوت في المحاكي داخل لوحة الإدارة، أو على رقم تجريبي.</p>
+              <h3>حتى يبقى الربط فعّالاً</h3>
+              <ul>
+                <li>قد تفصل Meta الرقم إذا لم يُفتح تطبيق WhatsApp Business على الهاتف لمدة أسبوعين تقريباً. يرسل لك ClickStore تذكيراً بعد 13 يوماً بدون نشاط.</li>
+                <li>مزامنة جهات الاتصال وسجل المحادثات ممكنة مرة واحدة فقط، خلال أول 24 ساعة بعد الربط.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="ar-bot">
+              <h2>بماذا يرد البوت ومتى يسكت</h2>
+              <h3>ماذا يفعل</h3>
+              <ul>
+                <li>يعرف من الرسالة إن كان الزبون يكتب بالعربية أو العبرية أو الإنجليزية، ويكمل بنفس اللغة.</li>
+                <li>يجيب عن الأسئلة الشائعة من معلومات مصلحتك، ويسأل أسئلة الطلب واحداً تلو الآخر (مثل نوع الخدمة، البلد والاسم).</li>
+                <li>يرسل رابطاً لصفحة مصلحتك، حيث يختار الزبون الموعد أو المنتج.</li>
+                <li>في باقة المحلات يمكن ربط مساعد ذكاء اصطناعي يجيب عن الأسئلة المفتوحة.</li>
+              </ul>
+              <h3>متى يسكت</h3>
+              <ul>
+                <li>عندما ترد على الزبون بنفسك من هاتفك، يسكت البوت في هذه المحادثة 4 ساعات افتراضياً. ويمكن تغيير المدة.</li>
+                <li>عندما ينهي البوت جمع التفاصيل ولا يجد جواباً، يترك المحادثة لك.</li>
+                <li>في السبت يرسل للزبون رداً واحداً فقط، ثم ينتظر حتى خروج السبت.</li>
+              </ul>
+              <p>زر لإيقاف البوت وتشغيله من لوحة الإدارة سيُضاف قريباً. حتى ذلك الحين يكفي أن ترد من هاتفك، أو أن تكتب لنا.</p>
+            </article>
+
+            <article class="help-article" id="ar-leads">
+              <h2>لوحة الزبائن</h2>
+              <p>كل استفسار جديد يُفتح كزبون محتمل في لوحة الإدارة، بعرض أعمدة أو قائمة. ويمرّ بالمراحل التالية، وكل انتقال يُحفظ في السجل:</p>
+              <ul>
+                <li><strong>جديد:</strong> الزبون كتب لأول مرة.</li>
+                <li><strong>وصلت التفاصيل:</strong> أنهى البوت جمع تفاصيل الطلب، أو حدّدت ذلك بنفسك.</li>
+                <li><strong>أُرسل عرض سعر:</strong> أرسلت عرض سعر (في الباقات التي فيها عروض أسعار).</li>
+                <li><strong>تم الحجز:</strong> حُجز موعد أو تأكّد الطلب.</li>
+                <li><strong>اكتمل:</strong> انتهى الشغل.</li>
+                <li><strong>لم يُغلق:</strong> الاستفسار لم يتحوّل إلى شغل. ويمكن فتحه من جديد.</li>
+              </ul>
+              <p>في باقتي الفنيين ومكاتب السفر، الزبون الذي استلم عرض سعر ولم يرد يصله تذكير لطيف بعد 48 ساعة. تنبيه لصاحب المصلحة عن زبون جاهز للإغلاق سيُضاف قريباً.</p>
+            </article>
+
+            <article class="help-article" id="ar-bookings">
+              <h2>المواعيد وقائمة الانتظار</h2>
+              <p>المواعيد متاحة في باقتي الصالونات والفنيين والخدمات الميدانية.</p>
+              <ul>
+                <li><strong>الخدمات والطاقم:</strong> لكل خدمة مدة ووقت تجهيز، ولكل شخص في الطاقم ساعات عمل خاصة. حالياً نضبطها معك، وشاشة تعديل في لوحة الإدارة ستُضاف قريباً.</li>
+                <li><strong>بدون حجز مزدوج:</strong> النظام لا يسمح بموعدين متداخلين لنفس الشخص، حتى لو حجز زبونان في نفس اللحظة.</li>
+                <li><strong>المواعيد المتاحة:</strong> افتراضياً كل 15 دقيقة، قبل ساعة على الأقل وحتى 60 يوماً للأمام.</li>
+                <li><strong>تأكيد وتذكير:</strong> يستلم الزبون تأكيداً في واتساب مع رابط للتغيير أو الإلغاء، وتذكيراً قبل الموعد بـ 24 ساعة.</li>
+                <li><strong>قائمة الانتظار:</strong> إذا لم يجد الزبون موعداً مناسباً ينضم إلى قائمة الانتظار. عندما يُلغى موعد يُعرض على التالي في القائمة، ولديه 30 دقيقة ليأخذه.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="ar-shabbat">
+              <h2>وضع السبت</h2>
+              <p>عندما يكون وضع السبت فعّالاً، يحسب ClickStore حسب موقع مصلحتك متى يدخل السبت ومتى يخرج. افتراضياً في البلاد يدخل السبت قبل الغروب بـ 20 دقيقة، ويمكن تغيير ذلك (مثلاً 40 دقيقة في القدس). وخروج السبت يُحسب حسب ظهور النجوم أو بعدد ثابت من الدقائق بعد الغروب.</p>
+              <ul>
+                <li>الزبون الذي يكتب في السبت يحصل على رد مهذّب واحد بأن المصلحة مغلقة، ويُحفظ استفساره لما بعد السبت. في الباقات التي فيها مواعيد يتضمن الرد رابطاً لحجز موعد.</li>
+                <li>التذكيرات والرسائل المجدولة تنتظر حتى خروج السبت.</li>
+                <li>يمكن أيضاً ضبط ساعات إغلاق ثابتة خلال الأسبوع، مثل المساء أو يوم العطلة.</li>
+              </ul>
+              <p>الأعياد، وأيام الإغلاق الخاصة مثل العيد أو الإجازة، ستُضاف قريباً.</p>
+            </article>
+
+            <article class="help-article" id="ar-privacy">
+              <h2>خصوصية الزبائن</h2>
+              <ul>
+                <li><strong>تشفير:</strong> أرقام هواتف الزبائن وأسماؤهم تُحفظ مشفّرة.</li>
+                <li><strong>فصل بين المصالح:</strong> كل مصلحة ترى زبائنها فقط.</li>
+                <li><strong>تسويق بالموافقة فقط:</strong> الرسائل التسويقية تصل فقط للزبون الذي وافق على استلامها. تأكيدات المواعيد وتذكيراتها تُرسل في كل الأحوال.</li>
+                <li>
+                  <strong>الإزالة:</strong> الزبون الذي يرسل رسالة فيها إحدى هذه الكلمات فقط يُزال فوراً من الرسائل التسويقية ويستلم تأكيداً:
+                  <span class="help-words">إلغاء, الغاء, إلغاء الاشتراك, الغاء الاشتراك, توقف, أوقف</span>
+                  <span class="help-words" lang="he" dir="rtl">הסר, הסרה, הסירו, תסירו אותי, הפסק, הפסיקו</span>
+                  <span class="help-words" lang="en" dir="ltr">STOP, unsubscribe, remove me</span>
+                </li>
+                <li><strong>التصدير والحذف:</strong> يمكنك أن تطلب منا تصدير أو حذف معلومات أي زبون. أزرار لذلك في لوحة الإدارة ستُضاف قريباً.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="ar-help">
+              <h2>مشاكل شائعة وتواصل</h2>
+              <ul>
+                <li><strong>البوت يرد لكن الزبائن لا يستلمون شيئاً:</strong> على الأغلب مصلحتك ما زالت في وضع الاختبار حتى موافقة Meta. يمكنك رؤية الرسائل في لوحة الإدارة.</li>
+                <li><strong>البوت توقف عن الرد على زبون معيّن:</strong> إذا رددت عليه من هاتفك، يسكت البوت في هذه المحادثة حتى 4 ساعات. وربما طلب الزبون الإزالة.</li>
+                <li><strong>انفصل الرقم:</strong> افتح تطبيق WhatsApp Business على هاتفك، واكتب لنا إذا لم يرجع الربط.</li>
+              </ul>
+              <p>تحتاج مساعدة؟ اكتب لنا على <a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- ───────────────────────── English ───────────────────────── -->
+        <div data-lang-block="en" hidden>
+          <nav class="help-toc" aria-label="Topics">
+            <a href="#en-start">Getting started</a>
+            <a href="#en-whatsapp">Connecting WhatsApp</a>
+            <a href="#en-bot">What the bot answers</a>
+            <a href="#en-leads">Lead board</a>
+            <a href="#en-bookings">Bookings and waitlist</a>
+            <a href="#en-shabbat">Shabbat mode</a>
+            <a href="#en-privacy">Customer privacy</a>
+            <a href="#en-help">Troubleshooting</a>
+          </nav>
+          <div class="help-articles">
+            <article class="help-article" id="en-start">
+              <h2>Getting started</h2>
+              <h3>Creating an account</h3>
+              <p>The business owner signs up with a phone number and password and gets a dashboard for the business. A sign-in lasts up to 12 hours, and changing the password signs out every open session.</p>
+              <h3>14-day trial</h3>
+              <p>Every new business gets a 14-day trial with all features and no credit card. Paying for a subscription on the site isn't open yet, so to continue after the trial, contact us.</p>
+              <h3>Choosing a pack for your trade</h3>
+              <p>Four ready-made packs exist today: shops and boutiques, travel agencies, field technicians, and salons and barbers. Each pack includes questions, common answers, messages and reminders in Hebrew, Arabic and English. We pick the pack together during setup.</p>
+            </article>
+
+            <article class="help-article" id="en-whatsapp">
+              <h2>Connecting WhatsApp</h2>
+              <h3>The official connection</h3>
+              <p>ClickStore connects through Meta's official WhatsApp Business Platform, with a sign-up flow in the browser. Your existing number stays yours and keeps working in the WhatsApp Business app on your phone, alongside the bot. You can also connect through an official WhatsApp provider (360dialog).</p>
+              <h3>Before Meta's approval</h3>
+              <p>Connecting a real number opens only after Meta or the provider approves ClickStore. Until then, trials run in test mode: the bot replies, but messages are kept in a log and never reach real customers. You can also try the bot in the simulator in your dashboard, or on a demo number.</p>
+              <h3>Keeping the connection active</h3>
+              <ul>
+                <li>Meta may disconnect a number if the WhatsApp Business app isn't opened for about two weeks. ClickStore reminds you after 13 days without activity.</li>
+                <li>Contacts and chat history can be synced once, within the first 24 hours after connecting.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="en-bot">
+              <h2>What the bot answers and when it stays quiet</h2>
+              <h3>What it does</h3>
+              <ul>
+                <li>Sees from the message whether the customer writes in Hebrew, Arabic or English, and continues in that language.</li>
+                <li>Answers common questions from your business info and asks the inquiry questions one at a time (for example service type, city and name).</li>
+                <li>Sends a link to your business page, where the customer picks a time or a product.</li>
+                <li>In the shops pack, an AI assistant can be connected to answer open questions.</li>
+              </ul>
+              <h3>When it stays quiet</h3>
+              <ul>
+                <li>When you reply to a customer yourself from your phone, the bot stays quiet in that chat for 4 hours by default. The time can be changed.</li>
+                <li>When the bot has collected the details and has no answer, it leaves the chat to you.</li>
+                <li>On Shabbat it sends a customer one reply only, then waits until Shabbat ends.</li>
+              </ul>
+              <p>A button to pause and resume the bot from the dashboard is coming soon. Until then, simply reply from your phone, or write to us.</p>
+            </article>
+
+            <article class="help-article" id="en-leads">
+              <h2>Lead board</h2>
+              <p>Every new inquiry opens as a lead in your dashboard, in a column or list view. A lead moves through these stages, and every move is kept in its history:</p>
+              <ul>
+                <li><strong>New:</strong> the customer wrote for the first time.</li>
+                <li><strong>Details received:</strong> the bot finished collecting the details, or you marked it yourself.</li>
+                <li><strong>Quote sent:</strong> you sent a quote (in packs with quotes).</li>
+                <li><strong>Booked:</strong> a booking or order was confirmed.</li>
+                <li><strong>Completed:</strong> the job is done.</li>
+                <li><strong>Lost:</strong> the inquiry didn't turn into a job. It can be reopened.</li>
+              </ul>
+              <p>In the field technician and travel agency packs, a customer who got a quote and didn't reply gets a gentle follow-up after 48 hours. Owner alerts for hot leads are coming soon.</p>
+            </article>
+
+            <article class="help-article" id="en-bookings">
+              <h2>Bookings and waitlist</h2>
+              <p>Bookings are available in the salon and field technician packs.</p>
+              <ul>
+                <li><strong>Services and staff:</strong> each service has a duration and a buffer, and each staff member has their own working hours. For now we set these up with you; an editing screen in the dashboard is coming soon.</li>
+                <li><strong>No double bookings:</strong> two overlapping bookings for the same staff member are impossible, even when two customers book at the same moment.</li>
+                <li><strong>Open times:</strong> by default every 15 minutes, at least one hour ahead and up to 60 days out.</li>
+                <li><strong>Confirmation and reminder:</strong> the customer gets a WhatsApp confirmation with a link to change or cancel, and a reminder 24 hours before.</li>
+                <li><strong>Waitlist:</strong> if no time fits, the customer can join the waitlist. When a booking is cancelled, it's offered to the next person, who has 30 minutes to claim it.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="en-shabbat">
+              <h2>Shabbat mode</h2>
+              <p>With Shabbat mode on, ClickStore calculates when Shabbat starts and ends for your location. In Israel, candle lighting defaults to 20 minutes before sunset and can be changed (for example 40 minutes in Jerusalem). The end of Shabbat follows nightfall or a fixed number of minutes after sunset.</p>
+              <ul>
+                <li>A customer who writes on Shabbat gets one polite reply saying the business is closed, and the inquiry is kept for after Shabbat. In packs with bookings, the reply includes a booking link.</li>
+                <li>Reminders and scheduled messages wait until Shabbat ends.</li>
+                <li>You can also set fixed weekly closed hours, such as evenings or a day off.</li>
+              </ul>
+              <p>Jewish holidays, and special closures such as Eid or a vacation, are coming soon.</p>
+            </article>
+
+            <article class="help-article" id="en-privacy">
+              <h2>Customer privacy</h2>
+              <ul>
+                <li><strong>Encryption:</strong> customer phone numbers and names are stored encrypted.</li>
+                <li><strong>Separation:</strong> each business sees only its own customers.</li>
+                <li><strong>Marketing with consent only:</strong> marketing messages go only to customers who agreed to them. Booking confirmations and reminders are always sent.</li>
+                <li>
+                  <strong>Opting out:</strong> a customer whose whole message is one of these words is removed from marketing at once and gets a confirmation:
+                  <span class="help-words">STOP, unsubscribe, remove me</span>
+                  <span class="help-words" lang="he" dir="rtl">הסר, הסרה, הסירו, תסירו אותי, הפסק, הפסיקו</span>
+                  <span class="help-words" lang="ar" dir="rtl">إلغاء, الغاء, إلغاء الاشتراك, الغاء الاشتراك, توقف, أوقف</span>
+                </li>
+                <li><strong>Export and deletion:</strong> you can ask us to export or delete any customer's data. Buttons for this in the dashboard are coming soon.</li>
+              </ul>
+            </article>
+
+            <article class="help-article" id="en-help">
+              <h2>Troubleshooting and contact</h2>
+              <ul>
+                <li><strong>The bot replies but customers receive nothing:</strong> your business is most likely still in test mode until Meta's approval. You can see the messages in your dashboard.</li>
+                <li><strong>The bot stopped replying to one customer:</strong> if you replied from your phone, the bot stays quiet in that chat for up to 4 hours. The customer may also have opted out.</li>
+                <li><strong>The number disconnected:</strong> open the WhatsApp Business app on your phone, and write to us if the connection doesn't come back.</li>
+              </ul>
+              <p>Need help? Email <a href="mailto:hello@safirlabs.com">hello@safirlabs.com</a>.</p>
+            </article>
+          </div>
+        </div>
+
+        <p id="help-empty" class="help-empty" hidden></p>
       </div>
     </main>
 
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>&copy; 2026 Safir Labs</div>
-        <div class="footer-right">
-          <div class="footer-links">
-            <a href="../../index.html" data-i18n="navHome">דף הבית</a>
-            <a href="../" data-i18n="crumbCs">ClickStore</a>
-            <a href="../../privacy.html" data-i18n="navPrivacy">פרטיות</a>
-            <a href="../../terms.html" data-i18n="navTerms">תנאים</a>
-            <a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>
-          </div>
-        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="../../" data-i18n="navHome">דף הבית</a>
+          <a href="../" data-keep-lang>ClickStore</a>
+          <a href="../../privacy.html" data-i18n="navPrivacy">פרטיות</a>
+          <a href="../../terms.html" data-i18n="navTerms">תנאים</a>
+          <a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>
+        </nav>
       </div>
     </footer>
-
-    <script>
-      (function () {
-        const CONTENT = {
-          he: {
-            dir: "rtl",
-            title: "ClickStore — מרכז עזרה | Safir Labs",
-            backToCs: "חזרה ל-ClickStore",
-            crumbCs: "ClickStore",
-            crumbHelp: "מרכז עזרה",
-            pageTitle: "מרכז העזרה של ClickStore",
-            pageSub:
-              "מדריכים קצרים ומעשיים לפי מה שקיים היום במערכת — חיבור וואטסאפ, לידים, תורים, מצב שבת ושמירה על פרטיות הלקוחות.",
-            searchPlaceholder: "חיפוש במדריכים (למשל: שבת, רשימת המתנה, הסר)...",
-            searchLabel: "חיפוש במרכז העזרה",
-            emptyText: "לא נמצאו מדריכים שתואמים לחיפוש. נסו מילה אחרת או פנו אלינו ב-hello@safirlabs.com.",
-            countAll: (n) => `מוצגים ${n} מדריכים`,
-            countFiltered: (n) => `נמצאו ${n} מדריכים`,
-            toc1: "התחלת עבודה",
-            toc2: "וואטסאפ",
-            toc3: "לידים",
-            toc4: "תורים והזמנות",
-            toc5: "מצב שבת וחגים",
-            toc6: "נתוני לקוחות",
-            toc7: "תקלות ויצירת קשר",
-            navHome: "דף הבית",
-            navPrivacy: "פרטיות",
-            navTerms: "תנאים",
-            articles: {
-              "getting-started": `
-                <h2>1. התחלת עבודה</h2>
-                <h3>הרשמה וחשבון בעל עסק</h3>
-                <p>ההרשמה מתבצעת באשף ההצטרפות בכתובת <code>/store/onboard</code> עם מספר טלפון, סיסמה (מאובטחת עם scrypt) ואישור תנאי השימוש. לאחר מכן מתחברים ללוח הניהול בכתובת <code>/store/&lt;tenantId&gt;/admin</code> עם סשן חתום ל-12 שעות.</p>
-                <h3>תקופת ניסיון של 14 יום</h3>
-                <p>כל חנות חדשה מקבלת <strong>14 ימי ניסיון</strong> עם גישה מלאה לתכונות המערכת. תשלום אונליין עבור המנוי של ClickStore עדיין מושבת בשלב זה — להמשך או התאמת חבילה פונים לתמיכה ב-<a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</p>
-                <h3>בחירת חבילת תחום (Industry Pack)</h3>
-                <p>המערכת כוללת 4 חבילות תחום מוכנות מראש בעברית, ערבית ואנגלית: <strong>חנויות וקמעונאות</strong> (<code>retail</code>), <strong>סוכנויות נסיעות</strong> (<code>travel</code>), <strong>טכנאים ושירותי שטח</strong> (<code>field-techs</code>), ו<strong>מספרות וסלוני יופי</strong> (<code>salons</code>). <span class="help-tag">[CONFIRM]</span> אם בחירת החבילה כבר זמינה בתוך מסך <code>/store/onboard</code> או מוגדרת מצד המערכת.</p>
-              `,
-              whatsapp: `
-                <h2>2. חיבור וואטסאפ והבוט</h2>
-                <h3>איך מחברים את המספר?</h3>
-                <ul>
-                  <li><strong>WhatsApp Cloud API רשמי (מומלץ):</strong> חיבור דרך <strong>Embedded Signup</strong> של Meta מתוך הדפדפן. במצב <strong>Coexistence</strong> המספר ממשיך לפעול כרגיל באפליקציית WhatsApp Business בטלפון במקביל לאוטומציה. בתוך 24 שעות מהחיבור המערכת מבקשת סנכרון חד-פעמי של אנשי קשר והיסטוריית שיחות.</li>
-                  <li><strong>סריקת QR (Baileys):</strong> קיימת גם אפשרות חיבור דרך QR בלוח הניהול, אך זו אינה הדרך הרשמית של Meta ועלולה לשאת סיכון חסימה.</li>
-                </ul>
-                <h3>מצב בדיקה (Test / Sandbox)</h3>
-                <p>כאשר דגל הסביבה <code>WHATSAPP_SANDBOX</code> פעיל (ברירת המחדל מחוץ לסביבת ייצור), הודעות יוצאות לא נשלחות ללקוחות אמיתיים אלא נרשמות ביומן ה-Sandbox הפנימי, וניתן לבדוק את הבוט עם מספר מדומה.</p>
-                <h3>מה הבוט עונה ומתי הוא שותק?</h3>
-                <ul>
-                  <li><strong>עונה אוטומטית:</strong> מזהה את שפת הלקוח (עברית, ערבית או אנגלית), עונה על שאלות נפוצות מהחבילה, ואוסף פרטי פנייה (intake) שאלה אחר שאלה. בחבילת <code>retail</code> הודעות שלא נענו בחבילה מועברות לסוכן ה-AI (אם מוגדר מפתח OpenAI).</li>
-                  <li><strong>שותק אוטומטית:</strong> אם חשבון הוואטסאפ לא במצב <code>ACTIVE</code>; אם בעל העסק ענה ידנית מאפליקציית WhatsApp Business בטלפון (מפעיל השהיה אוטומטית לפי <code>WA_HUMAN_TAKEOVER_MINUTES</code> — כרגע 60 דקות בקוד, מתוכנן להשתנות ל-4 שעות כברירת מחדל, ניתן לכיוון); או אם הבוט הושתק גלובלית (<code>ai_muted</code>) או למספר מסוים (<code>muted_phones</code>).</li>
-                </ul>
-                <h3>איך משהים או מכבים את הבוט?</h3>
-                <p>שליחת הודעה ידנית מהאפליקציה בטלפון עוצרת את הבוט לאותו לקוח למשך הזמן המוגדר (כרגע 60 דקות בקוד, ניתן לכיוון). בנוסף ניתן להפעיל השתקה (<code>ai_muted</code> / <code>muted_phones</code>) או לנתק את החשבון (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> המיקום המדויק של כפתור ההשתקה בלוח הניהול.</p>
-              `,
-              leads: `
-                <h2>3. לידים ושלבי הטיפול (Pipeline)</h2>
-                <p>כל פנייה חדשה נפתחת כליד משויך לעסק (tenant) ועוברת בין 6 שלבים מוגדרים מראש, עם תיעוד היסטוריית מעברים (<code>LeadEvent</code>) ומניעת דריסות במקביל:</p>
-                <ul>
-                  <li><strong>NEW (פנייה חדשה):</strong> הלקוח שלח הודעה ראשונה או נפתח ליד חדש.</li>
-                  <li><strong>QUALIFIED (פרטים התקבלו):</strong> נאספו פרטי הפנייה הראשוניים (איסוף פרטים הושלם או סומן ידנית).</li>
-                  <li><strong>QUOTE_SENT (הצעה נשלחה):</strong> נשלחה הצעת מחיר ללקוח (נשמרים תאריך השליחה והסכום).</li>
-                  <li><strong>BOOKED (נקבע / הוזמן):</strong> נקבע תור או אושרה הזמנה.</li>
-                  <li><strong>COMPLETED (הושלם):</strong> השירות או ההזמנה הסתיימו בהצלחה.</li>
-                  <li><strong>LOST (לא נסגר):</strong> הפנייה לא הבשילה לעסקה; ניתן לפתוח אותה מחדש לשלב <code>NEW</code>.</li>
-                </ul>
-              `,
-              bookings: `
-                <h2>4. תורים, שירותים ורשימת המתנה</h2>
-                <p>זמין בחבילות עם יכולת תיאום תורים (<code>salons</code> ו-<code>field-techs</code>):</p>
-                <ul>
-                  <li><strong>שירותים וזמני חפיצה:</strong> לכל שירות מוגדרים משך טיפול (<code>durationMin</code>) וזמן מרווח/התארגנות (<code>bufferMin</code>).</li>
-                  <li><strong>צוות ושעות פעילות:</strong> כל איש צוות משויך לשירותים שהוא מבצע. אם לאיש צוות מוגדרות שעות עבודה אישיות, הן גוברות על שעות הפעילות הכלליות של העסק. ניתן לחסום זמנים עם <code>TimeOff</code>.</li>
-                  <li><strong>מניעת כפילויות:</strong> חישוב תורים פנויים רץ בצעדים של 15 דקות (התראה מינימלית של 60 דקות מראש ועד 60 יום קדימה כברירת מחדל). מסד הנתונים אוכף אילוץ (<code>booking_no_overlap</code>) שמונע כפל תורים גם בפניות מקבילות.</li>
-                  <li><strong>ביטולים ורשימת המתנה:</strong> בעל העסק או הלקוח (דרך לינק הניהול) יכולים לבטל תור. ביטול מפעיל אוטומטית הצעה לבא בתור ברשימת ההמתנה עם חלון זמן של 30 דקות לתפוס את התור (<code>WAITLIST_OFFER_MINUTES</code>).</li>
-                </ul>
-              `,
-              shabbat: `
-                <h2>5. מצב שבת וחגים</h2>
-                <h3>איך מצב שבת עובד היום?</h3>
-                <p>כשמצב שבת מופעל, המערכת מחשבת אוטומטית את כניסת השבת (שקיעה ביום שישי פחות 18 דקות כברירת מחדל, או הגדרה מותאמת כמו 40 בירושלים / 30 בחיפה) ואת צאת השבת (צאת הכוכבים 8.5° או דקות קבועות אחרי השקיעה) לפי הקואורדינטות של העסק באזור זמן <code>Asia/Jerusalem</code>.</p>
-                <p>במהלך חלון השבת, הודעות נכנסות מקבלות את תגובת השבת של החבילה, והודעות יוצאות מתוזמנות (תזכורות והצעות המתנה) נדחות אוטומטית לאחרי צאת השבת.</p>
-                <h3>חגי ישראל</h3>
-                <p><strong>בקרוב (Coming soon):</strong> חסימה אוטומטית של חגי ישראל וימים טובים במערכת השערים והתורים עדיין אינה פעילה במנגנון השבת (כרגע יש רק שלדי תאריכים במודול הקמפיינים השיווקיים).</p>
-              `,
-              "customer-data": `
-                <h2>6. שמירה על נתוני הלקוחות (פרטיות)</h2>
-                <ul>
-                  <li><strong>הצפנה:</strong> מספרי טלפון, שמות ומזהים רגישים מוצפנים במסד הנתונים ב-<strong>AES-256-GCM</strong>.</li>
-                  <li><strong>מילות הסרה (Opt-out):</strong> אם לקוח שולח הודעה שכוללת רק מילת הסרה (עד 30 תווים), המערכת מסירה אותו מיידית משיווק ושולחת אישור הסרה:
-                    <br />עברית: <code>הסר</code>, <code>הסרה</code>, <code>הסירו</code>, <code>תסירו אותי</code>, <code>הפסק</code>, <code>הפסיקו</code>
-                    <br />ערבית: <code>إلغاء</code>, <code>الغاء</code>, <code>إلغاء الاشتراك</code>, <code>الغاء الاشتراك</code>, <code>توقف</code>, <code>أوقف</code>
-                    <br />אנגלית: <code>stop</code>, <code>unsubscribe</code>, <code>remove me</code>
-                  </li>
-                  <li><strong>ייצוא ומחיקת נתונים:</strong> קיימים מנגנוני ייצוא ומחיקת נתונים בצד השרת לצורך עמידה בחוק הגנת הפרטיות. ייצוא CSV גורף מלוח הניהול נמצא ברשימת הפיתוח להמשך (P2). <span class="help-tag">[CONFIRM]</span> הדרך המדויקת לייצוא/מחיקת לקוח בודד מתוך ממשק הניהול.</li>
-                </ul>
-              `,
-              troubleshooting: `
-                <h2>7. תקלות נפוצות ויצירת קשר</h2>
-                <ul>
-                  <li><strong>הבוט לא שולח הודעות אמיתיות:</strong> בדקו שמשתנה הסביבה <code>WHATSAPP_SANDBOX</code> מוגדר ל-<code>false</code> בסביבת ייצור ושסטטוס החיבור הוא <code>ACTIVE</code>.</li>
-                  <li><strong>הבוט הפסיק לענות ללקוח מסוים:</strong> ייתכן שעניתם לו ידנית מהאפליקציה בטלפון — במצב זה הבוט שותק אוטומטית ל-60 דקות כדי לא להפריע לשיחה אנושית.</li>
-                  <li><strong>ניתוק Coexistence:</strong> לפי כללי Meta, יש לפתוח את אפליקציית WhatsApp Business בטלפון לפחות פעם ב-13 יום כדי לשמור על החיבור פעיל.</li>
-                  <li><strong>אין אפשרות לסנכרן היסטוריה:</strong> Meta מאפשרת סנכרון היסטוריה ואנשי קשר רק בתוך 24 שעות מרגע החיבור הראשוני.</li>
-                </ul>
-                <p>צריכים עזרה? כתבו לנו ל-<a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</p>
-              `,
-            },
-          },
-          ar: {
-            dir: "rtl",
-            title: "ClickStore — مركز المساعدة | Safir Labs",
-            backToCs: "رجوع إلى ClickStore",
-            crumbCs: "ClickStore",
-            crumbHelp: "مركز المساعدة",
-            pageTitle: "مركز مساعدة ClickStore",
-            pageSub:
-              "أدلة قصيرة وعملية حسب ما هو مبني فعلياً اليوم — ربط الواتساب، الليدات، المواعيد، وضع السبت وخصوصية بيانات الزبائن.",
-            searchPlaceholder: "ابحث في الأدلة (مثل: سبت، انتظار، إلغاء)...",
-            searchLabel: "ابحث في مركز المساعدة",
-            emptyText: "ما لقينا نتائج مطابقة. جرّب كلمة تانية أو تواصل معنا على hello@safirlabs.com.",
-            countAll: (n) => `يتم عرض ${n} أدلة`,
-            countFiltered: (n) => `تم العثور على ${n} أدلة`,
-            toc1: "البداية",
-            toc2: "واتساب",
-            toc3: "الليدات",
-            toc4: "المواعيد والحجوزات",
-            toc5: "وضع السبت والأعياد",
-            toc6: "بيانات الزبائن",
-            toc7: "حل المشاكل والتواصل",
-            navHome: "الرئيسية",
-            navPrivacy: "الخصوصية",
-            navTerms: "الشروط",
-            articles: {
-              "getting-started": `
-                <h2>1. البداية</h2>
-                <h3>التسجيل وحساب صاحب العمل</h3>
-                <p>التسجيل بيتم عبر صفحة <code>/store/onboard</code> برقم الهاتف، كلمة سر (مشفرة بـ scrypt) والموافقة على الشروط. بعدها بتدخل لوحة التحكم على <code>/store/&lt;tenantId&gt;/admin</code> بجلسة مدتها 12 ساعة.</p>
-                <h3>تجربة مجانية 14 يوم</h3>
-                <p>كل متجر جديد بياخد <strong>14 يوم تجربة</strong> مع كل الميزات. الدفع الإلكتروني لاشتراك ClickStore نفسه مش مفعّل حالياً — للتمديد أو الباقات تواصل معنا على <a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</p>
-                <h3>اختيار باقة المجال (Industry Pack)</h3>
-                <p>في 4 باقات جاهزة بالعربي، العبري والإنجليزي: <strong>محلات وتجزئة</strong> (<code>retail</code>)، <strong>مكاتب سياحة وسفر</strong> (<code>travel</code>)، <strong>فنيين وخدمات ميدانية</strong> (<code>field-techs</code>)، و<strong>صالونات وحلاقين</strong> (<code>salons</code>). <span class="help-tag">[CONFIRM]</span> إذا اختيار الباقة موجود بواجهة <code>/store/onboard</code> حالياً أو بيتحدد من الإعدادات.</p>
-              `,
-              whatsapp: `
-                <h2>2. ربط الواتساب والبوت</h2>
-                <h3>كيف بتربط رقمك؟</h3>
-                <ul>
-                  <li><strong>WhatsApp Cloud API الرسمي (المفضّل):</strong> عبر <strong>Embedded Signup</strong> من Meta داخل المتصفح. مع ميزة <strong>Coexistence</strong> رقمك بضل شغال على تطبيق WhatsApp Business بتلفونك بنفس الوقت. خلال 24 ساعة من الربط النظام بطلب مزامنة جهات الاتصال وسجل المحادثات مرة واحدة.</li>
-                  <li><strong>مسح QR (Baileys):</strong> موجود كخيار باللوحة، لكنه غير رسمي من Meta وفيه خطر حظر الرقم.</li>
-                </ul>
-                <h3>وضع التجربة (Sandbox)</h3>
-                <p>لما يكون <code>WHATSAPP_SANDBOX</code> مفعّل (الوضع الافتراضي خارج الإنتاج)، الرسائل الصادرة ما بتوصل لزبائن حقيقيين وإنما بتنحفظ بسجل التجربة، وبتقدر تجرب البوت برقم وهمي.</p>
-                <h3>شو البوت بجاوب ومتى بسكت؟</h3>
-                <ul>
-                  <li><strong>بجاوب تلقائياً:</strong> بيتعرف ع لغة الزبون (عربي، عبري، إنجليزي)، بجاوب ع الأسئلة الشائعة بالباقة، وبجمع التفاصيل سؤال ورا سؤال. بباقة <code>retail</code> الرسائل اللي ما إلها جواب جاهز بتتحول لوكيل الذكاء الاصطناعي (إذا مفتاح OpenAI مضاف).</li>
-                  <li><strong>بسكت تلقائياً:</strong> إذا الحساب مش <code>ACTIVE</code>؛ إذا صاحب العمل رد يدوياً من تطبيق WhatsApp Business ع التلفون (بتوقف البوت تلقائياً حسب <code>WA_HUMAN_TAKEOVER_MINUTES</code> — حالياً 60 دقيقة بالكود وقابل للتعديل، مع خطة لرفعه لـ 4 ساعات)؛ أو إذا تم كتم البوت عاماً (<code>ai_muted</code>) أو لرقم معيّن (<code>muted_phones</code>).</li>
-                </ul>
-                <h3>كيف بتوقّف البوت مؤقتاً؟</h3>
-                <p>أي رد يدوي من تطبيق الهاتف بوقف البوت لهالزبون للمدة المحددة (حالياً 60 دقيقة بالكود، قابلة للتعديل). كمان بتقدر تكتمه (<code>ai_muted</code> / <code>muted_phones</code>) أو تفصل الربط (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> مكان زر الكتم الدقيق بلوحة التحكم.</p>
-              `,
-              leads: `
-                <h2>3. الليدات ومراحل المتابعة (Pipeline)</h2>
-                <p>كل استفسار جديد بنفتح كليد مربوط بالمتجر وبيمر بـ 6 مراحل ثابتة مع سجل تغييرات (<code>LeadEvent</code>):</p>
-                <ul>
-                  <li><strong>NEW (استفسار جديد):</strong> وصلت أول رسالة أو انفتح طلب جديد.</li>
-                  <li><strong>QUALIFIED (وصلت التفاصيل):</strong> خلص جمع الأسئلة الأولية للزبون.</li>
-                  <li><strong>QUOTE_SENT (انبعت عرض سعر):</strong> انبعت عرض السعر مع حفظ المبلغ وتاريخ الإرسال.</li>
-                  <li><strong>BOOKED (محجوز):</strong> تحدد موعد أو تأكد طلب.</li>
-                  <li><strong>COMPLETED (مكتمل):</strong> خلصت الخدمة أو تسلم الطلب.</li>
-                  <li><strong>LOST (ما تسكّر):</strong> الطلب ما كمل، وبتقدر ترجّعه لـ <code>NEW</code> إذا رجع الزبون.</li>
-                </ul>
-              `,
-              bookings: `
-                <h2>4. المواعيد، الخدمات وقائمة الانتظار</h2>
-                <p>متاح بباقات الحجز (<code>salons</code> و-<code>field-techs</code>):</p>
-                <ul>
-                  <li><strong>الخدمات والأوقات:</strong> كل خدمة إلها مدة (<code>durationMin</code>) ووقت فاصل (<code>bufferMin</code>).</li>
-                  <li><strong>الموظفين وساعات الدوام:</strong> كل موظف مربوط بالخدمات اللي بعملها، وساعاته الخاصة بتغلب ساعات المحل العامة. بتقدر تسكر أوقات إجازة بـ <code>TimeOff</code>.</li>
-                  <li><strong>منع الحجز المزدوج:</strong> المواعيد بتتحسب بخطوات 15 دقيقة (أقل إشعار مسبق 60 دقيقة ولحد 60 يوم لقدام)، وقاعدة البيانات بتمنع التداخل (<code>booking_no_overlap</code>).</li>
-                  <li><strong>الإلغاء وقائمة الانتظار:</strong> إذا التغى موعد من المالك أو الزبون، النظام بيبعت عرض تلقائي لأول شخص بقائمة الانتظار مع مهلة 30 دقيقة للحجز (<code>WAITLIST_OFFER_MINUTES</code>).</li>
-                </ul>
-              `,
-              shabbat: `
-                <h2>5. وضع السبت والأعياد</h2>
-                <h3>كيف بيشتغل وضع السبت؟</h3>
-                <p>عند تفعيل وضع السبت، النظام بحسب دخول السبت (غروب الجمعة ناقص 18 دقيقة افتراضياً، أو حسب إعدادات المدينة) وخروجه (8.5° تحت الأفق أو دقائق ثابتة) حسب إحداثيات المحل بتوقيت <code>Asia/Jerusalem</code>. خلال السبت النظام برد برسالة السبت وبأجّل الرسائل الصادرة لبعد انتهاء السبت.</p>
-                <h3>الأعياد</h3>
-                <p><strong>قريباً (Coming soon):</strong> الإغلاق التلقائي بأيام الأعياد لسا مش مربوط ببوابة الواتساب (موجود حالياً فقط كأمثلة تواريخ أولية بوحدة الحملات التسويقية).</p>
-              `,
-              "customer-data": `
-                <h2>6. بيانات الزبائن والخصوصية</h2>
-                <ul>
-                  <li><strong>التشفير:</strong> أرقام الهواتف والأسماء مشفرة بـ <strong>AES-256-GCM</strong>.</li>
-                  <li><strong>كلمات إلغاء الاشتراك (Opt-out):</strong> إذا الزبون بعت رسالة فيها فقط كلمة إلغاء (لحد 30 حرف)، النظام بوقف التسويق إله فوراً وببعت تأكيد:
-                    <br />عربي: <code>إلغاء</code>، <code>الغاء</code>، <code>إلغاء الاشتراك</code>، <code>الغاء الاشتراك</code>، <code>توقف</code>، <code>أوقف</code>
-                    <br />عبري: <code>הסר</code>، <code>הסרה</code>، <code>הסירו</code>، <code>תסירו אותי</code>، <code>הפסק</code>، <code>הפסיקו</code>
-                    <br />إنجليزي: <code>stop</code>، <code>unsubscribe</code>، <code>remove me</code>
-                  </li>
-                  <li><strong>التصدير والحذف:</strong> في نقاط برمجية لتصدير وحذف بيانات الزبون حسب قانون الخصوصية. تصدير CSV كامل من اللوحة لسا بقائمة التطوير (P2). <span class="help-tag">[CONFIRM]</span> طريقة التصدير/الحذف المباشرة من واجهة لوحة التحكم.</li>
-                </ul>
-              `,
-              troubleshooting: `
-                <h2>7. حل المشاكل والتواصل</h2>
-                <ul>
-                  <li><strong>البوت ما بيبعت رسائل حقيقية:</strong> تأكد إن <code>WHATSAPP_SANDBOX</code> مضبوط على <code>false</code> بالإنتاج وإن الحساب حالته <code>ACTIVE</code>.</li>
-                  <li><strong>البوت بطّل يرد ع زبون معيّن:</strong> غالباً ردّيت عليه يدوياً من تلفونك — هالشي بوقّف البوت 60 دقيقة تلقائياً.</li>
-                  <li><strong>فصل Coexistence:</strong> حسب قوانين Meta لازم تفتح تطبيق WhatsApp Business ع تلفونك مرة كل 13 يوم ع الأقل.</li>
-                  <li><strong>تواصل معنا:</strong> لأي مساعدة ابعتلنا على <a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</li>
-                </ul>
-              `,
-            },
-          },
-          en: {
-            dir: "ltr",
-            title: "ClickStore — Help Center | Safir Labs",
-            backToCs: "Back to ClickStore",
-            crumbCs: "ClickStore",
-            crumbHelp: "Help center",
-            pageTitle: "ClickStore Help Center",
-            pageSub:
-              "Practical guides reflecting what is built today — WhatsApp setup, sandbox mode, lead stages, bookings, Shabbat mode, and customer data privacy.",
-            searchPlaceholder: "Search guides (e.g. Shabbat, waitlist, stop)...",
-            searchLabel: "Search help center",
-            emptyText: "No guides matched your search. Try another keyword or email hello@safirlabs.com.",
-            countAll: (n) => `Showing ${n} guides`,
-            countFiltered: (n) => `Found ${n} matching guides`,
-            toc1: "Getting started",
-            toc2: "WhatsApp",
-            toc3: "Leads",
-            toc4: "Bookings",
-            toc5: "Shabbat & holidays",
-            toc6: "Customer data",
-            toc7: "Troubleshooting",
-            navHome: "Home",
-            navPrivacy: "Privacy",
-            navTerms: "Terms",
-            articles: {
-              "getting-started": `
-                <h2>1. Getting started</h2>
-                <h3>Sign up &amp; owner account</h3>
-                <p>Owners sign up via the wizard at <code>/store/onboard</code> using a phone number, password (hashed with scrypt), and terms consent, then sign in to <code>/store/&lt;tenantId&gt;/admin</code> with a 12-hour signed session.</p>
-                <h3>14-day trial</h3>
-                <p>Every new store starts with a <strong>14-day all-feature trial</strong>. Self-serve subscription checkout for ClickStore itself is not enabled yet — contact <a href="mailto:hello@safirlabs.com">hello@safirlabs.com</a> for billing or plan changes.</p>
-                <h3>Choosing your industry pack</h3>
-                <p>Four packs are built in Hebrew, Arabic, and English: <strong>Retail &amp; Boutiques</strong> (<code>retail</code>), <strong>Tour &amp; Travel Agencies</strong> (<code>travel</code>), <strong>Field Technicians</strong> (<code>field-techs</code>), and <strong>Salons &amp; Barbers</strong> (<code>salons</code>). <span class="help-tag">[CONFIRM]</span> whether pack selection is exposed in the <code>/store/onboard</code> UI yet or configured during provisioning.</p>
-              `,
-              whatsapp: `
-                <h2>2. WhatsApp &amp; the bot</h2>
-                <h3>How connecting works</h3>
-                <ul>
-                  <li><strong>Official WhatsApp Cloud API (recommended):</strong> Connects in the browser via Meta <strong>Embedded Signup</strong>. With <strong>Coexistence</strong>, your number stays active in the WhatsApp Business mobile app alongside automation. Within 24 hours of connecting, ClickStore requests a one-time contacts and chat history sync.</li>
-                  <li><strong>Legacy QR pairing (Baileys):</strong> Available in the dashboard, though unofficial and carries a Meta ban risk.</li>
-                </ul>
-                <h3>Test / Sandbox mode</h3>
-                <p>When <code>WHATSAPP_SANDBOX</code> is enabled (the default outside production), outbound messages are written to the internal sandbox log instead of real WhatsApp traffic, and a simulated account lets you test the bot without Meta.</p>
-                <h3>What the bot answers &amp; when it stays quiet</h3>
-                <ul>
-                  <li><strong>Answers automatically:</strong> Detects customer language (Hebrew, Arabic, English), answers pack FAQs, and runs one-question-at-a-time intake. In <code>retail</code>, unmatched messages fall back to the OpenAI sales agent if configured.</li>
-                  <li><strong>Stays quiet:</strong> When the account is not <code>ACTIVE</code>; when the owner replies manually from the WhatsApp Business mobile app (automatic hold via <code>WA_HUMAN_TAKEOVER_MINUTES</code> — currently 60 min in code, adjustable, with a planned default of 4 hours); or when muted via <code>ai_muted</code> or <code>muted_phones</code>.</li>
-                </ul>
-                <h3>Pausing the bot</h3>
-                <p>Replying manually from the Business app pauses the bot for that customer for the configured hold window (currently 60 minutes in code, adjustable). You can also mute via <code>ai_muted</code> / <code>muted_phones</code> or disconnect the Cloud account (<code>DISCONNECTED</code>). <span class="help-tag">[CONFIRM]</span> exact dashboard UI toggle location for muting.</p>
-              `,
-              leads: `
-                <h2>3. Leads &amp; pipeline stages</h2>
-                <p>Every inquiry is scoped to your store and moves through 6 enforced stages with a <code>LeadEvent</code> audit trail:</p>
-                <ul>
-                  <li><strong>NEW:</strong> Initial inbound message or manually created lead.</li>
-                  <li><strong>QUALIFIED:</strong> Intake questions completed or marked qualified.</li>
-                  <li><strong>QUOTE_SENT:</strong> A quote has been sent (records timestamp and optional amount).</li>
-                  <li><strong>BOOKED:</strong> An appointment is scheduled or order confirmed.</li>
-                  <li><strong>COMPLETED:</strong> Job or order completed.</li>
-                  <li><strong>LOST:</strong> Did not close; can be reopened back to <code>NEW</code>.</li>
-                </ul>
-              `,
-              bookings: `
-                <h2>4. Bookings, services &amp; waitlist</h2>
-                <p>Available on booking-enabled packs (<code>salons</code> and <code>field-techs</code>):</p>
-                <ul>
-                  <li><strong>Services:</strong> Each service defines <code>durationMin</code> and <code>bufferMin</code>.</li>
-                  <li><strong>Staff &amp; working hours:</strong> Staff members are linked to services they perform. Per-staff working hours override store-wide hours, and <code>TimeOff</code> blocks unavailability.</li>
-                  <li><strong>No double-booking:</strong> Slots are computed in 15-minute steps (60-minute minimum notice, up to 60 days ahead by default) and enforced at the Postgres level with an <code>EXCLUDE</code> constraint (<code>booking_no_overlap</code>).</li>
-                  <li><strong>Cancellations &amp; waitlist:</strong> When an owner or customer cancels a booking, the next waiting customer automatically receives a 30-minute claim offer (<code>WAITLIST_OFFER_MINUTES</code>).</li>
-                </ul>
-              `,
-              shabbat: `
-                <h2>5. Shabbat &amp; holidays mode</h2>
-                <h3>How Shabbat mode works today</h3>
-                <p>When enabled, ClickStore computes Friday candle lighting (18 minutes before sunset by default, or custom offsets like 40 in Jerusalem / 30 in Haifa) and Saturday Havdalah (8.5° tzeit or fixed offset) from your store's coordinates in <code>Asia/Jerusalem</code>. During Shabbat, inbound chats receive the pack's Shabbat auto-reply and scheduled outbox messages are deferred until after Havdalah.</p>
-                <h3>Jewish &amp; Israeli holidays</h3>
-                <p><strong>Coming soon:</strong> Automatic holiday calendar blocking is not yet wired into the inbound/outbox Shabbat gate (only structural date stubs exist in the marketing campaign module).</p>
-              `,
-              "customer-data": `
-                <h2>6. Your customers' data</h2>
-                <ul>
-                  <li><strong>Encryption:</strong> Customer phones, names, and tokens are encrypted at rest using <strong>AES-256-GCM</strong>.</li>
-                  <li><strong>Opt-out words:</strong> Exact-match messages (up to 30 characters) immediately disable marketing consent and send an opt-out confirmation:
-                    <br />Hebrew: <code>הסר</code>, <code>הסרה</code>, <code>הסירו</code>, <code>תסירו אותי</code>, <code>הפסק</code>, <code>הפסיקו</code>
-                    <br />Arabic: <code>إلغاء</code>, <code>الغاء</code>, <code>إلغاء الاشتراك</code>, <code>الغاء الاشتراك</code>, <code>توقف</code>, <code>أوقف</code>
-                    <br />English: <code>stop</code>, <code>unsubscribe</code>, <code>remove me</code>
-                  </li>
-                  <li><strong>Export &amp; delete:</strong> Backend export and erasure endpoints exist for Israeli privacy compliance. Bulk CSV export in the admin UI is on the P2 roadmap. <span class="help-tag">[CONFIRM]</span> exact admin UI controls for single-customer export/erase.</li>
-                </ul>
-              `,
-              troubleshooting: `
-                <h2>7. Troubleshooting &amp; contact</h2>
-                <ul>
-                  <li><strong>Bot isn't sending real WhatsApp messages:</strong> Confirm <code>WHATSAPP_SANDBOX</code> is <code>false</code> in production and the Cloud account status is <code>ACTIVE</code>.</li>
-                  <li><strong>Bot stopped replying to one customer:</strong> If you replied manually from your phone app, the 60-minute human takeover hold is active.</li>
-                  <li><strong>Coexistence disconnects:</strong> Meta requires opening the WhatsApp Business app on your phone at least once every 13 days.</li>
-                  <li><strong>History sync failed:</strong> Meta only allows contacts/history sync within 24 hours of Embedded Signup.</li>
-                </ul>
-                <p>Need help? Email <a href="mailto:hello@safirlabs.com">hello@safirlabs.com</a>.</p>
-              `,
-            },
-          },
-        };
-
-        const searchInput = document.getElementById("help-search");
-        const countEl = document.getElementById("help-search-count");
-        const emptyEl = document.getElementById("help-empty");
-        const articleEls = Array.from(document.querySelectorAll(".help-article[data-article]"));
-        const langBtns = Array.from(document.querySelectorAll(".lang-btn[data-lang]"));
-        let currentLang = "he";
-
-        function filterArticles() {
-          const dict = CONTENT[currentLang] || CONTENT.he;
-          const q = (searchInput.value || "").trim().toLowerCase();
-          let visible = 0;
-
-          articleEls.forEach((el) => {
-            const matches = !q || el.textContent.toLowerCase().includes(q);
-            el.hidden = !matches;
-            if (matches) visible++;
-          });
-
-          emptyEl.hidden = visible > 0;
-          emptyEl.textContent = dict.emptyText;
-          countEl.textContent = q ? dict.countFiltered(visible) : dict.countAll(visible);
-        }
-
-        function applyLang(lang) {
-          currentLang = CONTENT[lang] ? lang : "he";
-          const dict = CONTENT[currentLang];
-          document.documentElement.lang = currentLang;
-          document.documentElement.dir = dict.dir;
-          document.title = dict.title;
-
-          document.querySelectorAll("[data-i18n]").forEach((el) => {
-            const key = el.getAttribute("data-i18n");
-            if (dict[key]) el.textContent = dict[key];
-          });
-
-          searchInput.placeholder = dict.searchPlaceholder;
-          searchInput.setAttribute("aria-label", dict.searchLabel);
-
-          articleEls.forEach((el) => {
-            const id = el.getAttribute("data-article");
-            el.innerHTML = dict.articles[id] || "";
-          });
-
-          langBtns.forEach((btn) => {
-            btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === currentLang ? "true" : "false");
-          });
-
-          filterArticles();
-        }
-
-        langBtns.forEach((btn) => {
-          btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
-        });
-        searchInput.addEventListener("input", filterArticles);
-
-        const initial = new URLSearchParams(window.location.search).get("lang");
-        applyLang(initial && CONTENT[initial] ? initial : "he");
-      })();
-    </script>
   </body>
 </html>
