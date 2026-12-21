@@ -87,7 +87,7 @@ Research on Israeli software tools and WhatsApp bots that local small businesses
 2. **Base CRM:**
    - *"Base CRM is super affordable for keeping client cards and invoices in one place."*
    - *"It lets you click to send a PDF to WhatsApp, but it won't reply for you when you're on a ladder or under a sink."*
-   - *"ClickStore sits in front on your WhatsApp number, qualifies the lead in Hebrew or Arabic, and pauses automatically when you reply from your phone (configurable, e.g. 4 hours)."*
+   - *"ClickStore sits in front on your WhatsApp number, qualifies the lead in Hebrew or Arabic, and pauses automatically when you reply from your phone (4 hours by default)."*
 3. **Calmark:**
    - *"Calmark is solid for salon calendars, and on their higher tiers it sends reminders."*
    - *"With ClickStore, you don't pay extra just to unlock WhatsApp or get stuck on a 300-message cap — your number stays in your WhatsApp Business app and answers in both Hebrew and Arabic."*
@@ -102,7 +102,7 @@ Research on Israeli software tools and WhatsApp bots that local small businesses
    - *"ClickStore fills your calendar and lead board from WhatsApp, and can integrate alongside your invoicing."*
 6. **Glassix / Commbox / Gambot / Local Bots:**
    - *"Tools like Commbox or Glassix are built for 20-seat call centers, and agency bots often charge thousands of shekels just to set up."*
-   - *"ClickStore gives you a ready-made Hebrew and Arabic assistant for your trade in 10 minutes, with Shabbat mode built in."*
+   - *"ClickStore gives you a ready-made Hebrew and Arabic assistant for your trade, set up with you in one short call, with Shabbat mode built in."*
    - *"You can try it for 14 days in test mode or on our demo number before paying a shekel."*
 
 ---

@@ -1,0 +1,4 @@
+# GitHub Pages (Jekyll) settings.
+# docs/ holds internal ClickStore sales and planning notes; keep them off safirlabs.com.
+exclude:
+  - docs

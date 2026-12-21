@@ -1,69 +1,71 @@
 # ClickStore — Business Owner FAQ (`he` / `ar` / `en`)
 
-> **Verification note:** Answers below reflect only what is confirmed for ClickStore's landing page and Meta WhatsApp Business Platform setup. Items marked **`[CONFIRM]`** depend on internal ClickStore backend/billing/policy implementation and must be verified before publishing externally.
+> **Internal sales doc, not published on safirlabs.com.** Answers were checked against ClickStore `feat/verticals-platform` on 2026-12-21. Items still marked **`[CONFIRM]`** are business decisions for Ali (pricing, Meta fees, hosting, support access, cancellation), not code questions.
+>
+> Facts from the code: owner takeover pause defaults to 4 hours (`WA_HUMAN_TAKEOVER_MINUTES`, per-chat pause/resume exists in the API, dashboard button not built yet); customer phones and names are encrypted with AES-256-GCM; every row is tenant-scoped; export/erase endpoints exist (dashboard buttons not built yet); holidays are not in the Shabbat Sentinel yet; a real number connects only after Meta (Cloud API) or 360dialog approval; until then tenants run in sandbox (messages logged, not sent).
 
 ---
 
 ## עברית (`he`)
 
 ### 1. כמה זה עולה?
-מתחילים בתקופת ניסיון של **14 יום**. המחיר החודשי הקבוע עדיין לא מפורסם באתר ונקבע בשיחת ההדגמה לפי סוג העסק והיקף ההודעות. `[CONFIRM: תנאי התמחור הסופיים והאם עלויות ההודעות של Meta כלולות או בנפרד]`
+מתחילים ב-**14 ימי ניסיון** עם כל היכולות, בלי כרטיס אשראי. המחיר החודשי עדיין לא מפורסם ונקבע בשיחת ההדגמה לפי סוג העסק וכמות הפניות. `[CONFIRM: המחיר הסופי, והאם עלויות ההודעות של Meta כלולות]`
 
 ### 2. מה קורה למספר הוואטסאפ הקיים שלי?
-המספר העסקי הקיים שלך נשאר שלך. החיבור מתבצע דרך תהליך ה-**Embedded Signup** הרשמי של Meta, ובמצב **Coexistence** אפשר להמשיך להשתמש באפליקציית WhatsApp Business בטלפון במקביל לאוטומציה. `[CONFIRM: האם כל לקוחות הפיילוט מחוברים דרך Coexistence או שבחלקם נדרש מספר ייעודי]`
+המספר נשאר שלך. החיבור עובר דרך הפלטפורמה הרשמית של Meta, ואפשר להמשיך לענות מאפליקציית WhatsApp Business בטלפון במקביל לבוט. אפשר גם לחבר מספר ייעודי. החיבור למספר אמיתי ייפתח אחרי ש-Meta תאשר את ClickStore; עד אז הניסיון רץ במצב בדיקה או על מספר הדגמה.
 
 ### 3. מי רואה את הנתונים של הלקוחות שלי?
-הנתונים מיועדים לניהול הפניות והתורים של העסק שלך בלוח הניהול של ClickStore. `[CONFIRM: מדיניות גישת צוות התמיכה של Safir Labs, הצפנה, מיקום אחסון הנתונים ותקופת שמירה]`
+רק העסק שלך, בלוח הניהול שלו. כל עסק מופרד מהאחרים, ומספרי טלפון ושמות של לקוחות נשמרים מוצפנים. `[CONFIRM: גישה של צוות התמיכה, מיקום האחסון ותקופת השמירה]`
 
 ### 4. אפשר לכבות את הבוט?
-כן, ניתן להשהות הודעות אוטומטיות (למשל במצב שבת וחג) או להמשיך לענות ידנית ישירות מהטלפון. `[CONFIRM: האם יש כפתור כיבוי גלובלי מיידי בלחיצה אחת או פר-שיחה בלוח הניהול]`
+כשאתה עונה ללקוח מהטלפון, הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל. בשבת הוא שולח רק תשובה אחת. כפתור השהיה בלוח הניהול יתווסף בקרוב; עד אז אנחנו יכולים להשהות אותו בשבילך.
 
 ### 5. מה קורה אם הבוט עונה תשובה לא נכונה?
-במקרה של טעות, אתה יכול להשיב ללקוח ידנית מהטלפון ולתקן מיד. `[CONFIRM: מנגנון העברת שיחה לנציג אנושי (human handoff) ואיך מעדכנים את בסיס הידע של העסק]`
+אפשר להיכנס לשיחה ולענות בעצמך מהטלפון, והבוט זז הצידה. כשאין לבוט תשובה, הוא משאיר את השיחה לך. את התשובות הנפוצות אנחנו מעדכנים איתך בזמן ההקמה. `[CONFIRM: מתי בעל העסק יוכל לערוך תשובות לבד]`
 
 ### 6. איך מבטלים?
-ניתן להפסיק את החיבור ולבטל את השירות ללא המשך חיוב לאחר תקופת הניסיון. `[CONFIRM: תהליך הביטול המדויק (בשירות עצמי או דרך פנייה לתמיכה), תקופת הודעה מוקדמת, וניתוק ה-WABA מ-Meta]`
+אין התחייבות בתקופת הניסיון. מפסיקים בפנייה אלינו. `[CONFIRM: תהליך הביטול אחרי תשלום, תקופת הודעה מוקדמת וניתוק המספר מ-Meta]`
 
 ---
 
 ## العربية (`ar`)
 
 ### 1. قديش السعر؟
-البداية بفترة تجربة لمدة **14 يوم**. الأسعار الثابتة غير منشورة حالياً على الموقع ويتم الاتفاق عليها خلال مكالمة العرض التجريبي حسب حجم العمل. `[CONFIRM: باقات الأسعار النهائية وهل تشمل رسوم رسائل Meta أم تحسب بشكل منفصل]`
+البداية بتجربة **14 يوم** مع كل الميزات، بدون بطاقة ائتمان. السعر الشهري لسا مش منشور، ومنتفق عليه بمكالمة العرض حسب نوع المصلحة وعدد الاستفسارات. `[CONFIRM: السعر النهائي، وهل رسوم رسائل Meta مشمولة]`
 
-### 2. شو بصير برقم الواتساب الحالي تبعي؟
-رقمك التجاري بضل إلك. الربط بصير عبر **Embedded Signup** الرسمي من Meta، ومع ميزة **Coexistence** بتقدر تكمل تستخدم تطبيق WhatsApp Business على تلفونك بنفس الوقت مع الأتمتة. `[CONFIRM: هل كل الحسابات التجريبية بتشتغل بوضع Coexistence أو في حالات بتحتاج رقم منفصل]`
+### 2. شو بصير برقم الواتساب تبعي؟
+الرقم بضل إلك. الربط عبر منصة Meta الرسمية، وبتقدر تكمل ترد من تطبيق WhatsApp Business ع تلفونك جنب البوت. وبتقدر كمان تربط رقم خاص للبوت. ربط رقم حقيقي بيفتح بعد ما توافق Meta على ClickStore؛ لحد هداك الوقت التجربة بتشتغل بوضع الاختبار أو ع رقم تجريبي.
 
 ### 3. مين بشوف بيانات زبايني؟
-البيانات مخصصة لإدارة استفسارات ومواعيد محلك داخل لوحة تحكم ClickStore. `[CONFIRM: صلاحيات وصول فريق دعم Safir Labs، التشفير، مكان استضافة البيانات، ومدة الاحتفاظ بها]`
+بس مصلحتك، بلوحة الإدارة تبعها. كل مصلحة منفصلة عن غيرها، وأرقام الزباين وأسماءهم محفوظة مشفّرة. `[CONFIRM: وصول فريق الدعم، مكان التخزين، ومدة الاحتفاظ]`
 
 ### 4. بقدر أطفّي البوت؟
-نعم، بتقدر توقّف الردود التلقائية (مثل وضع السبت والأعياد) أو ترد يدوياً من تلفونك. `[CONFIRM: وجود زر إيقاف فوري شامل للبوت أو لكل محادثة على حدة من لوحة التحكم]`
+لما ترد ع الزبون من تلفونك، البوت بسكت بهاي المحادثة 4 ساعات بشكل افتراضي. وبالسبت ببعت رد واحد بس. زر إيقاف بلوحة الإدارة جاي قريباً؛ لحد هداك إحنا بنقدر نوقفه عنك.
 
-### 5. شو بصير إذا البوت جاوب إجابة غلط؟
-بتقدر تتدخل فوراً وترد على الزبون يدوياً من تلفونك لتصحيح المعلومة. `[CONFIRM: آلية تحويل المحادثة لصاحب العمل عند عدم التأكد وكيفية تعديل معلومات البوت]`
+### 5. شو بصير إذا البوت جاوب غلط؟
+بتقدر تفوت ع المحادثة وترد إنت من تلفونك، والبوت بيترك المحادثة إلك. ولما ما يكون عنده جواب، بيترك المحادثة إلك. الأجوبة الشائعة منحدّثها معك وقت التجهيز. `[CONFIRM: إيمتى صاحب المصلحة رح يقدر يعدّل الأجوبة لحاله]`
 
-### 6. كيف بلغي الاشتراك؟
-بتقدر توقف الخدمة بدون متابعة بعد فترة التجربة. `[CONFIRM: خطوات الإلغاء الدقيقة (ذاتياً أم عبر الدعم)، فترة الإشعار المسبق، وفصل حساب الواتساب عن Meta]`
+### 6. كيف بلغي؟
+ما في التزام بفترة التجربة. بتوقف بس تحكي معنا. `[CONFIRM: طريقة الإلغاء بعد الدفع، فترة الإشعار، وفصل الرقم عن Meta]`
 
 ---
 
 ## English (`en`)
 
 ### 1. What does it cost?
-You start with a **14-day trial**. Fixed pricing is not published yet and is shared during the demo call based on your business needs and volume. `[CONFIRM: final pricing tiers and whether Meta per-message fees are bundled or billed separately]`
+You start with a **14-day trial** with every feature and no credit card. Pricing isn't published yet and is set on the demo call based on your type of business and inquiry volume. `[CONFIRM: final price, and whether Meta's per-message fees are included]`
 
 ### 2. What happens to my existing WhatsApp number?
-You keep your existing business number. Onboarding uses Meta's official **Embedded Signup**, and with **Coexistence** you can keep using the WhatsApp Business app on your phone alongside automation. `[CONFIRM: whether all trial tenants use Coexistence or if any cases require a dedicated API number]`
+It stays yours. The connection goes through Meta's official platform, and you can keep replying from the WhatsApp Business app on your phone alongside the bot. A dedicated number also works. Connecting a real number opens once Meta approves ClickStore; until then, trials run in test mode or on a demo number.
 
 ### 3. Who sees my customers' data?
-Customer inquiries and booking details are used to run your business's inbox and lead board in ClickStore. `[CONFIRM: Safir Labs support access policy, encryption at rest, hosting region, and data retention window]`
+Only your business, in its own dashboard. Each business is kept separate, and customer phone numbers and names are stored encrypted. `[CONFIRM: support access policy, hosting region, retention period]`
 
 ### 4. Can I turn the bot off?
-Yes—automated replies can be paused (such as during Shabbat/holiday mode) and you can reply manually from your phone. `[CONFIRM: whether there is a one-click global pause toggle and/or per-chat bot mute in the dashboard]`
+When you reply to a customer from your phone, the bot stays quiet in that chat for 4 hours by default. On Shabbat it sends one reply only. A pause button in the dashboard is coming soon; until then we can pause it for you.
 
 ### 5. What if it answers wrong?
-You can step in anytime and reply manually from WhatsApp to correct the answer. `[CONFIRM: automatic human-handoff fallback threshold and how owners edit/correct knowledge-base answers]`
+Join the chat and reply from your phone, and the bot steps aside. When the bot has no answer, it leaves the chat to you. We update the common answers with you during setup. `[CONFIRM: when owners can edit answers themselves]`
 
 ### 6. How do I cancel?
-You can stop using the service after the trial without ongoing commitment. `[CONFIRM: exact self-serve or support cancellation flow, notice period, and WABA disconnection steps]`
+There is no commitment during the trial; just tell us. `[CONFIRM: cancellation after payment, notice period, disconnecting the number from Meta]`
