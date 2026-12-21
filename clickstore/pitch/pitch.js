@@ -51,8 +51,9 @@ function render() {
   list.forEach((el, i) => {
     el.hidden = i !== index;
   });
-  prevBtn.disabled = index === 0;
-  nextBtn.disabled = index === list.length - 1;
+  // aria-disabled (not disabled) so a focused button keeps focus on the first/last slide.
+  prevBtn.setAttribute("aria-disabled", String(index === 0));
+  nextBtn.setAttribute("aria-disabled", String(index === list.length - 1));
   counter.textContent = `${index + 1} / ${list.length}`;
   if (announce) {
     const heading = list[index].querySelector("h1, h2");
@@ -82,7 +83,10 @@ document.addEventListener("keydown", (e) => {
   const rtl = document.documentElement.dir === "rtl";
   const forward = rtl ? "ArrowLeft" : "ArrowRight";
   const back = rtl ? "ArrowRight" : "ArrowLeft";
-  if (e.key === forward || e.key === "PageDown" || (e.key === " " && !interactive)) {
+  if (e.key === " " && !interactive) {
+    e.preventDefault();
+    go(e.shiftKey ? -1 : 1);
+  } else if (e.key === forward || e.key === "PageDown") {
     e.preventDefault();
     go(1);
   } else if (e.key === back || e.key === "PageUp") {

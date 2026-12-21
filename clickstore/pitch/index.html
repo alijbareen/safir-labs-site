@@ -13,6 +13,7 @@
     <meta name="description" content="מצגת קצרה על ClickStore לעסקים קטנים בישראל, בעברית, בערבית ובאנגלית." />
     <meta name="theme-color" content="#FAF9F7" />
     <link rel="canonical" href="https://safirlabs.com/clickstore/pitch/" />
+    <script src="../cs-boot.js"></script>
     <link rel="icon" type="image/svg+xml" href="../../assets/safir-mark.svg" />
     <link rel="stylesheet" href="../../styles.css" />
     <link rel="stylesheet" href="../clickstore.css" />
@@ -43,11 +44,12 @@
         </div>
       </header>
 
-      <main class="pitch-stage" id="pitch-stage" aria-roledescription="carousel" aria-label="ClickStore">
+      <main class="pitch-stage" id="pitch-stage">
+        <section class="pitch-carousel" aria-roledescription="carousel" aria-label="ClickStore">
         <div class="pitch-deck" data-lang-block="he">
           <div class="pitch-slide" role="group" data-slide="0" aria-roledescription="slide" aria-label="1 / 8">
             <span class="pitch-kicker">Safir Labs · ישראל</span>
-            <h1>ClickStore: עוזר הוואטסאפ של העסק שלך</h1>
+            <h1>ClickStore: עוזר הוואטסאפ של העסק שלכם</h1>
             <p class="pitch-lead">מענה בעברית, בערבית ובאנגלית, איסוף פרטי פנייה, קביעת תורים ומצב שבת, על מספר הוואטסאפ של העסק.</p>
             <p class="pitch-sub">בנוי לעסקים מקומיים: טכנאים, מספרות, סוכנויות נסיעות וחנויות.</p>
           </div>
@@ -177,11 +179,12 @@
           </div>
         </div>
 
+        </section>
       </main>
 
       <footer class="pitch-foot">
         <div class="pitch-nav">
-          <button class="pitch-btn" id="prev-btn" type="button" data-i18n="prev" disabled>הקודם</button>
+          <button class="pitch-btn" id="prev-btn" type="button" data-i18n="prev" aria-disabled="true">הקודם</button>
           <button class="pitch-btn" id="next-btn" type="button" data-i18n="next">הבא</button>
         </div>
         <div class="pitch-counter" id="slide-counter" aria-hidden="true">1 / 8</div>

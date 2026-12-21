@@ -10,6 +10,7 @@
 //   .lang-btn[data-lang]         -> language switcher buttons (aria-pressed)
 
 export const LANGS = { he: "rtl", ar: "rtl", en: "ltr" };
+const isLang = (x) => typeof x === "string" && Object.hasOwn(LANGS, x);
 const STORE_KEY = "cs-lang";
 
 function saved() {
@@ -30,9 +31,9 @@ function save(lang) {
 
 export function initialLang() {
   const fromUrl = new URLSearchParams(window.location.search).get("lang");
-  if (fromUrl && LANGS[fromUrl]) return fromUrl;
+  if (isLang(fromUrl)) return fromUrl;
   const fromStore = saved();
-  if (fromStore && LANGS[fromStore]) return fromStore;
+  if (isLang(fromStore)) return fromStore;
   return "he";
 }
 
@@ -52,7 +53,7 @@ export function initLang({ copy, onChange }) {
   const buttons = Array.from(document.querySelectorAll(".lang-btn[data-lang]"));
 
   function apply(lang, { push } = { push: false }) {
-    const active = LANGS[lang] && copy[lang] ? lang : "he";
+    const active = isLang(lang) && Object.hasOwn(copy, lang) ? lang : "he";
     const dict = copy[active];
     root.lang = active;
     root.dir = LANGS[active];
@@ -102,6 +103,7 @@ export function initLang({ copy, onChange }) {
     }
 
     if (onChange) onChange(active, dict);
+    root.classList.remove("cs-pending");
     return active;
   }
 

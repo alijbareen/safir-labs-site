@@ -145,11 +145,11 @@ body {
   transition: background-color 140ms ease, border-color 140ms ease;
 }
 
-.pitch-btn:hover:not(:disabled) {
+.pitch-btn:hover:not([aria-disabled="true"]) {
   border-color: var(--ink);
 }
 
-.pitch-btn:disabled {
+.pitch-btn[aria-disabled="true"] {
   opacity: 0.4;
   cursor: default;
 }
@@ -211,4 +211,8 @@ body {
   .pitch-back {
     display: none;
   }
+}
+
+.pitch-carousel {
+  display: contents;
 }

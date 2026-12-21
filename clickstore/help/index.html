@@ -15,10 +15,7 @@
     />
     <meta name="theme-color" content="#FAF9F7" />
     <link rel="canonical" href="https://safirlabs.com/clickstore/help/" />
-    <link rel="alternate" hreflang="he" href="https://safirlabs.com/clickstore/help/" />
-    <link rel="alternate" hreflang="ar" href="https://safirlabs.com/clickstore/help/?lang=ar" />
-    <link rel="alternate" hreflang="en" href="https://safirlabs.com/clickstore/help/?lang=en" />
-    <link rel="alternate" hreflang="x-default" href="https://safirlabs.com/clickstore/help/" />
+    <script src="../cs-boot.js"></script>
     <link rel="icon" type="image/svg+xml" href="../../assets/safir-mark.svg" />
     <link rel="stylesheet" href="../../styles.css" />
     <link rel="stylesheet" href="../clickstore.css" />
@@ -55,7 +52,7 @@
     <main id="main" tabindex="-1">
       <section class="help-hero">
         <div class="container">
-          <nav class="help-breadcrumb" aria-label="Breadcrumb">
+          <nav class="help-breadcrumb" aria-label="מיקום בדף" data-i18n-attr="aria-label:crumbLabel">
             <a href="../" data-keep-lang>ClickStore</a>
             <span aria-hidden="true">/</span>
             <span aria-current="page" data-i18n="crumbHelp">מרכז עזרה</span>
@@ -128,7 +125,7 @@
               </ul>
               <h3>מתי הוא שותק</h3>
               <ul>
-                <li>כשאתם עונים ללקוח בעצמכם מהטלפון, הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל. אפשר לשנות את משך הזמן.</li>
+                <li>כשאתם עונים ללקוח בעצמכם מהטלפון, הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל. אם צריך, נכוון את הזמן בשבילכם.</li>
                 <li>כשהבוט סיים לאסוף את הפרטים ואין לו תשובה, הוא משאיר את השיחה לכם.</li>
                 <li>בשבת הוא שולח ללקוח תשובה אחת בלבד, ואז מחכה למוצאי שבת.</li>
               </ul>
@@ -169,7 +166,7 @@
                 <li>תזכורות והודעות מתוזמנות מחכות למוצאי שבת.</li>
                 <li>אפשר להגדיר גם שעות סגירה קבועות בשבוע, למשל ערב או יום חופש.</li>
               </ul>
-              <p>חגים ומועדים, וגם ימי סגירה מיוחדים כמו חופשה, יתווספו בקרוב.</p>
+              <p>חגי ישראל, וגם ימי סגירה משלכם כמו עיד או חופשה, יתווספו בקרוב.</p>
             </article>
 
             <article class="help-article" id="he-privacy">
@@ -181,7 +178,7 @@
                 <li>
                   <strong>הסרה:</strong> לקוח שכותב הודעה שכולה אחת מהמילים האלה מוסר מיד מהודעות שיווקיות ומקבל אישור:
                   <span class="help-words">הסר, הסרה, הסירו, תסירו אותי, הפסק, הפסיקו</span>
-                  <span class="help-words" lang="ar" dir="rtl">إلغاء, الغاء, إلغاء الاشتراك, الغاء الاشتراك, توقف, أوقف</span>
+                  <span class="help-words" lang="ar" dir="rtl">إلغاء، الغاء، إلغاء الاشتراك، الغاء الاشتراك، توقف، أوقف</span>
                   <span class="help-words" lang="en" dir="ltr">STOP, unsubscribe, remove me</span>
                 </li>
                 <li><strong>ייצוא ומחיקה:</strong> אפשר לבקש מאיתנו ייצוא או מחיקה של המידע של לקוח. כפתורים לכך בלוח הניהול יתווספו בקרוב.</li>
@@ -192,7 +189,7 @@
               <h2>תקלות נפוצות ויצירת קשר</h2>
               <ul>
                 <li><strong>הבוט עונה אבל הלקוחות לא מקבלים כלום:</strong> כנראה שהעסק עדיין במצב בדיקה, עד אישור Meta. אפשר לראות את ההודעות בלוח הניהול.</li>
-                <li><strong>הבוט הפסיק לענות ללקוח מסוים:</strong> אם עניתם לו מהטלפון, הבוט שותק בשיחה הזאת עד 4 שעות. ייתכן גם שהלקוח ביקש הסרה.</li>
+                <li><strong>הבוט הפסיק לענות ללקוח מסוים:</strong> אם עניתם לו מהטלפון, הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל. ייתכן גם שהלקוח ביקש הסרה.</li>
                 <li><strong>המספר התנתק:</strong> פתחו את אפליקציית WhatsApp Business בטלפון, וכתבו לנו אם החיבור לא חוזר.</li>
               </ul>
               <p>צריכים עזרה? כתבו לנו ל-<a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</p>
@@ -217,8 +214,8 @@
               <h2>البداية</h2>
               <h3>فتح حساب</h3>
               <p>صاحب المصلحة يفتح حساباً برقم هاتف وكلمة سر، ويدخل إلى لوحة الإدارة الخاصة بمصلحته. يبقى الدخول فعّالاً حتى 12 ساعة، وتغيير كلمة السر يُخرج كل الأجهزة المتصلة.</p>
-              <h3>14 يوماً تجربة</h3>
-              <p>كل مصلحة جديدة تحصل على 14 يوماً تجربة مع كل الميزات، بدون بطاقة ائتمان. الدفع للاشتراك غير متاح في الموقع بعد، لذلك للاستمرار بعد التجربة تواصل معنا.</p>
+              <h3>تجربة لمدة 14 يوماً</h3>
+              <p>كل مصلحة جديدة تحصل على تجربة لمدة 14 يوماً مع كل الميزات، بدون بطاقة ائتمان. الدفع للاشتراك غير متاح في الموقع بعد، لذلك للاستمرار بعد التجربة تواصل معنا.</p>
               <h3>اختيار باقة حسب المجال</h3>
               <p>توجد اليوم أربع باقات جاهزة: محلات وبوتيكات، مكاتب سفر وسياحة، فنيّون وخدمات ميدانية، وصالونات وحلاقة. كل باقة فيها أسئلة وأجوبة شائعة ورسائل وتذكيرات بالعربية والعبرية والإنجليزية. نختار الباقة معاً عند التجهيز.</p>
             </article>
@@ -247,7 +244,7 @@
               </ul>
               <h3>متى يسكت</h3>
               <ul>
-                <li>عندما ترد على الزبون بنفسك من هاتفك، يسكت البوت في هذه المحادثة 4 ساعات افتراضياً. ويمكن تغيير المدة.</li>
+                <li>عندما ترد على الزبون بنفسك من هاتفك، يسكت البوت في هذه المحادثة 4 ساعات افتراضياً. وإذا احتجت نعدّل المدة لك.</li>
                 <li>عندما ينهي البوت جمع التفاصيل ولا يجد جواباً، يترك المحادثة لك.</li>
                 <li>في السبت يرسل للزبون رداً واحداً فقط، ثم ينتظر حتى خروج السبت.</li>
               </ul>
@@ -288,7 +285,7 @@
                 <li>التذكيرات والرسائل المجدولة تنتظر حتى خروج السبت.</li>
                 <li>يمكن أيضاً ضبط ساعات إغلاق ثابتة خلال الأسبوع، مثل المساء أو يوم العطلة.</li>
               </ul>
-              <p>الأعياد، وأيام الإغلاق الخاصة مثل العيد أو الإجازة، ستُضاف قريباً.</p>
+              <p>الأعياد اليهودية، وأيام إغلاق خاصة بمصلحتك مثل العيد أو الإجازة، ستُضاف قريباً.</p>
             </article>
 
             <article class="help-article" id="ar-privacy">
@@ -299,7 +296,7 @@
                 <li><strong>تسويق بالموافقة فقط:</strong> الرسائل التسويقية تصل فقط للزبون الذي وافق على استلامها. تأكيدات المواعيد وتذكيراتها تُرسل في كل الأحوال.</li>
                 <li>
                   <strong>الإزالة:</strong> الزبون الذي يرسل رسالة فيها إحدى هذه الكلمات فقط يُزال فوراً من الرسائل التسويقية ويستلم تأكيداً:
-                  <span class="help-words">إلغاء, الغاء, إلغاء الاشتراك, الغاء الاشتراك, توقف, أوقف</span>
+                  <span class="help-words">إلغاء، الغاء، إلغاء الاشتراك، الغاء الاشتراك، توقف، أوقف</span>
                   <span class="help-words" lang="he" dir="rtl">הסר, הסרה, הסירו, תסירו אותי, הפסק, הפסיקו</span>
                   <span class="help-words" lang="en" dir="ltr">STOP, unsubscribe, remove me</span>
                 </li>
@@ -311,7 +308,7 @@
               <h2>مشاكل شائعة وتواصل</h2>
               <ul>
                 <li><strong>البوت يرد لكن الزبائن لا يستلمون شيئاً:</strong> على الأغلب مصلحتك ما زالت في وضع الاختبار حتى موافقة Meta. يمكنك رؤية الرسائل في لوحة الإدارة.</li>
-                <li><strong>البوت توقف عن الرد على زبون معيّن:</strong> إذا رددت عليه من هاتفك، يسكت البوت في هذه المحادثة حتى 4 ساعات. وربما طلب الزبون الإزالة.</li>
+                <li><strong>البوت توقف عن الرد على زبون معيّن:</strong> إذا رددت عليه من هاتفك، يسكت البوت في هذه المحادثة 4 ساعات افتراضياً. وربما طلب الزبون الإزالة.</li>
                 <li><strong>انفصل الرقم:</strong> افتح تطبيق WhatsApp Business على هاتفك، واكتب لنا إذا لم يرجع الربط.</li>
               </ul>
               <p>تحتاج مساعدة؟ اكتب لنا على <a href="mailto:hello@safirlabs.com" dir="ltr">hello@safirlabs.com</a>.</p>
@@ -366,7 +363,7 @@
               </ul>
               <h3>When it stays quiet</h3>
               <ul>
-                <li>When you reply to a customer yourself from your phone, the bot stays quiet in that chat for 4 hours by default. The time can be changed.</li>
+                <li>When you reply to a customer yourself from your phone, the bot stays quiet in that chat for 4 hours by default. We can adjust that for you.</li>
                 <li>When the bot has collected the details and has no answer, it leaves the chat to you.</li>
                 <li>On Shabbat it sends a customer one reply only, then waits until Shabbat ends.</li>
               </ul>
@@ -407,7 +404,7 @@
                 <li>Reminders and scheduled messages wait until Shabbat ends.</li>
                 <li>You can also set fixed weekly closed hours, such as evenings or a day off.</li>
               </ul>
-              <p>Jewish holidays, and special closures such as Eid or a vacation, are coming soon.</p>
+              <p>Jewish holidays, and your own closures such as Eid or a vacation, are coming soon.</p>
             </article>
 
             <article class="help-article" id="en-privacy">
@@ -420,7 +417,7 @@
                   <strong>Opting out:</strong> a customer whose whole message is one of these words is removed from marketing at once and gets a confirmation:
                   <span class="help-words">STOP, unsubscribe, remove me</span>
                   <span class="help-words" lang="he" dir="rtl">הסר, הסרה, הסירו, תסירו אותי, הפסק, הפסיקו</span>
-                  <span class="help-words" lang="ar" dir="rtl">إلغاء, الغاء, إلغاء الاشتراك, الغاء الاشتراك, توقف, أوقف</span>
+                  <span class="help-words" lang="ar" dir="rtl">إلغاء، الغاء، إلغاء الاشتراك، الغاء الاشتراك، توقف، أوقف</span>
                 </li>
                 <li><strong>Export and deletion:</strong> you can ask us to export or delete any customer's data. Buttons for this in the dashboard are coming soon.</li>
               </ul>
@@ -430,7 +427,7 @@
               <h2>Troubleshooting and contact</h2>
               <ul>
                 <li><strong>The bot replies but customers receive nothing:</strong> your business is most likely still in test mode until Meta's approval. You can see the messages in your dashboard.</li>
-                <li><strong>The bot stopped replying to one customer:</strong> if you replied from your phone, the bot stays quiet in that chat for up to 4 hours. The customer may also have opted out.</li>
+                <li><strong>The bot stopped replying to one customer:</strong> if you replied from your phone, the bot stays quiet in that chat for 4 hours by default. The customer may also have opted out.</li>
                 <li><strong>The number disconnected:</strong> open the WhatsApp Business app on your phone, and write to us if the connection doesn't come back.</li>
               </ul>
               <p>Need help? Email <a href="mailto:hello@safirlabs.com">hello@safirlabs.com</a>.</p>
@@ -445,7 +442,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>&copy; 2026 Safir Labs</div>
-        <nav class="footer-links" aria-label="Footer">
+        <nav class="footer-links" aria-label="קישורים" data-i18n-attr="aria-label:footerLabel">
           <a href="../../" data-i18n="navHome">דף הבית</a>
           <a href="../" data-keep-lang>ClickStore</a>
           <a href="../../privacy.html" data-i18n="navPrivacy">פרטיות</a>

@@ -15,10 +15,7 @@
     />
     <meta name="theme-color" content="#FAF9F7" />
     <link rel="canonical" href="https://safirlabs.com/clickstore/" />
-    <link rel="alternate" hreflang="he" href="https://safirlabs.com/clickstore/" />
-    <link rel="alternate" hreflang="ar" href="https://safirlabs.com/clickstore/?lang=ar" />
-    <link rel="alternate" hreflang="en" href="https://safirlabs.com/clickstore/?lang=en" />
-    <link rel="alternate" hreflang="x-default" href="https://safirlabs.com/clickstore/" />
+    <script src="./cs-boot.js"></script>
     <link rel="icon" type="image/svg+xml" href="../assets/safir-mark.svg" />
     <link rel="stylesheet" href="../styles.css" />
     <link rel="stylesheet" href="./clickstore.css" />
@@ -101,12 +98,11 @@
               </span>
             </div>
             <ol class="cs-chat-body">
-              <li class="cs-bubble cs-bubble-in" data-i18n="chat1">היי, כמה עולה ניקוי מזגן?</li>
-              <li class="cs-bubble cs-bubble-out" data-i18n="chat2">
-                היי! כאן מיזוג הצפון. ניקוי מזגן עילי מתחיל ב-250 ₪. באיזו עיר אתם?
-              </li>
-              <li class="cs-bubble cs-bubble-in" data-i18n="chat3">בחיפה</li>
-              <li class="cs-bubble cs-bubble-out">
+              <li class="cs-bubble cs-bubble-out"><span class="visually-hidden" data-i18n="whoCustomer">הלקוח:</span> <span data-i18n="chat1">היי, כמה עולה ניקוי מזגן?</span></li>
+              <li class="cs-bubble cs-bubble-in"><span class="visually-hidden" data-i18n="whoBot">ClickStore:</span> <span data-i18n="chat2">היי! כאן מיזוג הצפון. ניקוי מזגן מתחיל ב-250 ₪. באיזו עיר אתם?</span></li>
+              <li class="cs-bubble cs-bubble-out"><span class="visually-hidden" data-i18n="whoCustomer">הלקוח:</span> <span data-i18n="chat3">בחיפה</span></li>
+              <li class="cs-bubble cs-bubble-in">
+                <span class="visually-hidden" data-i18n="whoBot">ClickStore:</span>
                 <span data-i18n="chat4">מעולה. אפשר לבחור מועד לביקור כאן:</span>
                 <span class="cs-bubble-link" data-i18n="chatLink">בחירת מועד</span>
               </li>
@@ -189,8 +185,7 @@
               </div>
               <h3 data-i18n="f5Title">אתם בשליטה</h3>
               <p data-i18n="f5Body">
-                עניתם ללקוח בעצמכם מאפליקציית WhatsApp Business? הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל, ואפשר לשנות את משך
-                הזמן.
+                עניתם ללקוח בעצמכם מאפליקציית WhatsApp Business? הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל, ואם צריך, נכוון את הזמן בשבילכם.
               </p>
             </article>
 
@@ -275,11 +270,11 @@
               <div class="cs-calc-metrics">
                 <div class="cs-metric">
                   <span class="cs-metric-label" id="calc-month-label" data-i18n="calcMonthLabel">הכנסה אפשרית בחודש</span>
-                  <output class="cs-metric-value" id="calc-month-out" for="calc-missed calc-rate calc-value" aria-labelledby="calc-month-label" dir="ltr">₪2,925</output>
+                  <output class="cs-metric-value" id="calc-month-out" for="calc-missed calc-rate calc-value" aria-labelledby="calc-month-label" aria-live="off">₪2,925</output>
                 </div>
                 <div class="cs-metric">
                   <span class="cs-metric-label" id="calc-year-label" data-i18n="calcYearLabel">בשנה</span>
-                  <output class="cs-metric-value" id="calc-year-out" for="calc-missed calc-rate calc-value" aria-labelledby="calc-year-label" dir="ltr">₪35,100</output>
+                  <output class="cs-metric-value" id="calc-year-out" for="calc-missed calc-rate calc-value" aria-labelledby="calc-year-label" aria-live="off">₪35,100</output>
                 </div>
               </div>
               <p class="cs-calc-verdict" id="calc-verdict" aria-live="polite"></p>
@@ -376,7 +371,7 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div>&copy; 2026 Safir Labs</div>
-        <nav class="footer-links" aria-label="Footer">
+        <nav class="footer-links" aria-label="קישורים" data-i18n-attr="aria-label:footerLabel">
           <a href="../" data-i18n="navHome">דף הבית</a>
           <a href="./help/" data-keep-lang data-i18n="navHelp">מרכז עזרה</a>
           <a href="../privacy.html" data-i18n="navPrivacy">פרטיות</a>

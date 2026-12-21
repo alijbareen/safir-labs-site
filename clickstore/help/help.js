@@ -10,6 +10,8 @@ const COPY = {
     skip: "דילוג לתוכן",
     backToCs: "ClickStore",
     crumbHelp: "מרכז עזרה",
+    crumbLabel: "מיקום בדף",
+    footerLabel: "קישורים",
     pageTitle: "מרכז העזרה של ClickStore",
     pageSub: "מדריכים קצרים על מה שקיים היום במערכת, ומה עוד בדרך.",
     searchLabel: "חיפוש במרכז העזרה",
@@ -27,11 +29,13 @@ const COPY = {
     skip: "انتقل إلى المحتوى",
     backToCs: "ClickStore",
     crumbHelp: "مركز المساعدة",
+    crumbLabel: "مكانك في الموقع",
+    footerLabel: "روابط",
     pageTitle: "مركز مساعدة ClickStore",
     pageSub: "أدلة قصيرة عمّا هو موجود اليوم في النظام، وما هو في الطريق.",
     searchLabel: "ابحث في مركز المساعدة",
     searchPlaceholder: "مثلاً: السبت، قائمة الانتظار، إلغاء",
-    count: (n) => (n === 1 ? "وجدنا دليلاً واحداً" : `وجدنا ${n} أدلة`),
+    count: (n) => (n === 1 ? "وجدنا دليلاً واحداً" : n === 2 ? "وجدنا دليلين" : n <= 10 ? `وجدنا ${n} أدلة` : `وجدنا ${n} دليلاً`),
     empty: "لم نجد دليلاً مناسباً. جرّب كلمة أخرى أو اكتب لنا على hello@safirlabs.com.",
     navHome: "الرئيسية",
     navPrivacy: "الخصوصية",
@@ -44,6 +48,8 @@ const COPY = {
     skip: "Skip to content",
     backToCs: "ClickStore",
     crumbHelp: "Help center",
+    crumbLabel: "Breadcrumb",
+    footerLabel: "Links",
     pageTitle: "ClickStore help center",
     pageSub: "Short guides on what the system does today, and what is on the way.",
     searchLabel: "Search the help center",
@@ -96,7 +102,7 @@ function filter() {
   const toc = block.querySelector(".help-toc");
   if (toc) toc.hidden = terms.length > 0;
   const dict = COPY[lang];
-  countEl.textContent = terms.length ? dict.count(visible) : "";
+  countEl.textContent = terms.length && visible > 0 ? dict.count(visible) : "";
   emptyEl.textContent = dict.empty;
   emptyEl.hidden = visible > 0;
 }

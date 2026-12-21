@@ -20,7 +20,10 @@ const COPY = {
     chatName: "מיזוג הצפון",
     chatStatus: "עונה אוטומטית",
     chat1: "היי, כמה עולה ניקוי מזגן?",
-    chat2: "היי! כאן מיזוג הצפון. ניקוי מזגן עילי מתחיל ב-250 ₪. באיזו עיר אתם?",
+    chat2: "היי! כאן מיזוג הצפון. ניקוי מזגן מתחיל ב-250 ₪. באיזו עיר אתם?",
+    whoCustomer: "הלקוח:",
+    whoBot: "ClickStore:",
+    footerLabel: "קישורים",
     chat3: "בחיפה",
     chat4: "מעולה. אפשר לבחור מועד לביקור כאן:",
     chatLink: "בחירת מועד",
@@ -45,7 +48,7 @@ const COPY = {
       "זמני כניסת השבת וצאתה מחושבים לפי מיקום העסק. בשבת הלקוח מקבל תשובה מנומסת אחת, והודעות מתוזמנות מחכות למוצאי שבת. חגים יתווספו בקרוב.",
     f5Title: "אתם בשליטה",
     f5Body:
-      "עניתם ללקוח בעצמכם מאפליקציית WhatsApp Business? הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל, ואפשר לשנות את משך הזמן.",
+      "עניתם ללקוח בעצמכם מאפליקציית WhatsApp Business? הבוט שותק בשיחה הזאת 4 שעות כברירת מחדל, ואם צריך, נכוון את הזמן בשבילכם.",
     f6Title: "פרטיות הלקוחות",
     f6Body:
       "טלפונים ושמות של לקוחות נשמרים מוצפנים. לקוח שכותב \"הסר\" או \"STOP\" מוסר מיד מהודעות שיווקיות, ושיווק נשלח רק למי שהסכים לקבל אותו.",
@@ -68,7 +71,7 @@ const COPY = {
     calcYearLabel: "בשנה",
     calcFormula: "החישוב: פניות בשבוע × 52 ÷ 12 × אחוז סגירה × שווי עבודה.",
     verdictMore: "זה בערך פי {ratio} מהמחיר החודשי שהכנסתם.",
-    verdictLess: "במספרים האלה המחיר גבוה מההכנסה שאפשר להחזיר.",
+    verdictLess: "במספרים האלה המחיר גבוה מההכנסה שאפשר להרוויח.",
     pricingHeading: "מחיר ותקופת ניסיון",
     pricingBadge: "14 ימי ניסיון",
     pricingTitle: "המחיר נקבע בהדגמה",
@@ -111,6 +114,9 @@ const COPY = {
     chatStatus: "يرد تلقائياً",
     chat1: "مرحبا، قديش تنظيف المكيف؟",
     chat2: "أهلا! معك تكييف الشمال. تنظيف المكيف بيبلّش من 250 ₪. بأي بلد إنت؟",
+    whoCustomer: "الزبون:",
+    whoBot: "ClickStore:",
+    footerLabel: "روابط",
     chat3: "بحيفا",
     chat4: "تمام. بتقدر تختار موعد للزيارة من هون:",
     chatLink: "اختيار موعد",
@@ -135,7 +141,7 @@ const COPY = {
       "مواعيد دخول السبت وخروجه تُحسب حسب موقع مصلحتك. خلال السبت يحصل الزبون على رد مهذّب واحد، والرسائل المجدولة تنتظر حتى خروج السبت. الأعياد قريباً.",
     f5Title: "القرار بيدك",
     f5Body:
-      "رددت على الزبون بنفسك من تطبيق WhatsApp Business؟ يتوقف البوت عن الرد في هذه المحادثة 4 ساعات افتراضياً، ويمكن تغيير المدة.",
+      "رددت على الزبون بنفسك من تطبيق WhatsApp Business؟ يتوقف البوت عن الرد في هذه المحادثة 4 ساعات افتراضياً، وإذا احتجت نعدّل المدة لك.",
     f6Title: "خصوصية الزبائن",
     f6Body:
       "أرقام الهواتف والأسماء تُحفظ مشفّرة. الزبون الذي يكتب \"إلغاء\" أو \"توقف\" يُزال فوراً من الرسائل التسويقية، والتسويق يصل فقط لمن وافق على استلامه.",
@@ -157,7 +163,7 @@ const COPY = {
     calcMonthLabel: "دخل محتمل في الشهر",
     calcYearLabel: "في السنة",
     calcFormula: "الحساب: استفسارات في الأسبوع × 52 ÷ 12 × نسبة الإغلاق × قيمة الشغل.",
-    verdictMore: "هذا تقريباً {ratio} أضعاف السعر الشهري الذي أدخلته.",
+    verdictMore: "هذا أكثر بحوالي {ratio} مرة من السعر الشهري الذي أدخلته.",
     verdictLess: "بهذه الأرقام السعر أعلى من الدخل الذي يمكن استرجاعه.",
     pricingHeading: "السعر وفترة التجربة",
     pricingBadge: "تجربة 14 يوماً",
@@ -200,7 +206,10 @@ const COPY = {
     chatName: "North Cooling",
     chatStatus: "Replies automatically",
     chat1: "Hi, how much is an AC cleaning?",
-    chat2: "Hi! This is North Cooling. A wall-unit cleaning starts at ₪250. Which city are you in?",
+    chat2: "Hi! This is North Cooling. An AC cleaning starts at ₪250. Which city are you in?",
+    whoCustomer: "Customer:",
+    whoBot: "ClickStore:",
+    footerLabel: "Links",
     chat3: "Haifa",
     chat4: "Great. You can pick a time for the visit here:",
     chatLink: "Pick a time",
@@ -225,7 +234,7 @@ const COPY = {
       "Shabbat start and end times are calculated for your location. On Shabbat a customer gets one polite reply, and scheduled messages wait until Shabbat ends. Holidays are coming soon.",
     f5Title: "You stay in control",
     f5Body:
-      "Replied to a customer yourself from the WhatsApp Business app? The bot stays quiet in that chat for 4 hours by default, and the time can be changed.",
+      "Replied to a customer yourself from the WhatsApp Business app? The bot stays quiet in that chat for 4 hours by default, and we can adjust that for you.",
     f6Title: "Customer privacy",
     f6Body:
       "Customer phone numbers and names are stored encrypted. A customer who writes \"STOP\" is removed from marketing at once, and marketing only goes to people who agreed to it.",
@@ -310,7 +319,15 @@ function updateCalc() {
 }
 
 if (inputs.every(Boolean)) {
-  inputs.forEach((input) => input.addEventListener("input", updateCalc));
+  inputs.forEach((input) => {
+    input.addEventListener("input", updateCalc);
+    // Show the value actually used once the field is left (empty, negative or above max).
+    input.addEventListener("change", () => {
+      const used = read(input);
+      if (String(used) !== input.value) input.value = String(used);
+      updateCalc();
+    });
+  });
 }
 
 initLang({

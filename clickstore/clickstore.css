@@ -704,3 +704,30 @@ ol.cs-steps {
     transition: none !important;
   }
 }
+
+/* Early language boot (cs-boot.js): show the right language block before scripts run,
+   and hide dictionary-driven text until it has been translated. */
+html[lang="ar"] [data-lang-block]:not([data-lang-block="ar"]),
+html[lang="en"] [data-lang-block]:not([data-lang-block="en"]) {
+  display: none !important;
+}
+
+html[lang="ar"] [data-lang-block="ar"][hidden],
+html[lang="en"] [data-lang-block="en"][hidden] {
+  display: block !important;
+}
+
+html[lang="ar"] .pitch-deck[data-lang-block="ar"][hidden],
+html[lang="en"] .pitch-deck[data-lang-block="en"][hidden] {
+  display: contents !important;
+}
+
+html.cs-pending [data-i18n] {
+  visibility: hidden;
+}
+
+@media (max-width: 400px) {
+  .site-header .brand span {
+    display: none;
+  }
+}
