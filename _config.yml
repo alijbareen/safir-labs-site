@@ -1,0 +1,5 @@
+# GitHub Pages (Jekyll) settings.
+# Internal ClickStore docs now live in the private safirlabs/ClickStore repo (docs/sales/).
+# Keep any future docs/ folder off safirlabs.com.
+exclude:
+  - docs
